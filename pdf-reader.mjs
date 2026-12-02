@@ -96,7 +96,12 @@ export class PDFReader {
     download.href = url;
     download.download = "";
     download.textContent = "Download";
-    this.toolbar.append(download, this.status);
+    this.toolbar.append(download);
+    this.printButton = button("", () => this.print());
+    this.printButton.className = "pdf-print";
+    this.printButton.setAttribute("aria-label", "Print PDF");
+    this.printButton.title = "Print PDF";
+    this.toolbar.append(this.status);
     this.onVisibility = () => {
       if (!document.hidden) this.checkVersion();
     };
@@ -436,6 +441,43 @@ export class PDFReader {
     anchor.scale *= factor;
     await this.restore(this.active, anchor);
   }
+  async print() {
+    if (!this.active || this.printButton.disabled) return;
+    this.printButton.disabled = true;
+    try {
+      const bytes = await this.active.doc.getData();
+      if (this.dead) return;
+      this.clearPrintFrame();
+      this.printUrl = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
+      const iframe = document.createElement("iframe");
+      iframe.className = "pdf-print-frame";
+      iframe.title = "PDF print document";
+      iframe.onload = () => {
+        try {
+          iframe.contentWindow.focus();
+          iframe.contentWindow.print();
+        } catch (error) {
+          this.status.textContent = "Could not open printing. Please download the PDF to print.";
+          console.error(error);
+        } finally {
+          this.printButton.disabled = false;
+        }
+      };
+      iframe.src = this.printUrl;
+      this.printFrame = iframe;
+      document.body.append(iframe);
+    } catch (error) {
+      this.printButton.disabled = false;
+      this.status.textContent = "Could not open printing. Please download the PDF to print.";
+      console.error(error);
+    }
+  }
+  clearPrintFrame() {
+    this.printFrame?.remove();
+    if (this.printUrl) URL.revokeObjectURL(this.printUrl);
+    this.printFrame = null;
+    this.printUrl = null;
+  }
   async toggleFullscreen() {
     if (!this.active) return;
     this.generation = (this.generation || 0) + 1;
@@ -465,6 +507,7 @@ export class PDFReader {
   destroy() {
     if (this.dead) return;
     this.dead = true;
+    this.clearPrintFrame();
     clearInterval(this.timer);
     document.removeEventListener("visibilitychange", this.onVisibility);
     this.observer.disconnect();
