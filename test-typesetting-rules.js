@@ -1745,17 +1745,19 @@ test("docx: Behar 5784 keeps indexed quote marker after closing punctuation", ()
 test("docx: reported single quote closers use closing glyphs", () => {
   const cases = [
     ["/chayai-sara/5786/", "on time?’ He wasn't bothered"],
-    ["/pekudei/5785/", "near the galley.’\nTo my surprise"],
+    ["/pekudei/5785/", "near the galley.’ To my surprise"],
     ["/korach/5785/", "speak with you.’ I thought"],
     ["/ki-seitzei/5785/", "'Sure,’ they said"],
-    ["/ki-savo/5785/", "Sheps’\nsefer"],
-    ["/pesach/5785/story-1/", "'True,’ I\nadmitted"],
+    ["/ki-savo/5785/", "Sheps’ sefer"],
+    ["/pesach/5785/story-1/", "'True,’ I admitted"],
     ["/elul/5784/", "for supper?’ So she gives"],
     ["/shavuos/5783/", "We want it to remain with us.”"],
   ];
 
   for (const [route, expected] of cases) {
-    assertContains(convertedDocx(route), expected, `${route} closing quote`);
+    // Pandoc can rewrap lines after unrelated edits earlier in a paragraph.
+    const typst = convertedDocx(route).replace(/\s+/gu, " ");
+    assertContains(typst, expected, `${route} closing quote`);
   }
 });
 
@@ -2381,13 +2383,13 @@ test("docx: Naso 5784 repairs nested Tehillim source parenthesis", () => {
   assertNotContains(typst, "(תהילים (", "raw nested Tehillim source parenthesis");
 });
 
-test("docx: Shavuos 5785 repairs nested Melachim source parenthesis", () => {
+test("docx: Shavuos 5785 keeps unparenthesized Melachim source in order", () => {
   const typst = convertedDocx("/shavuos/5785/").replace(/\s+/g, " ");
 
   assertContains(
     typst,
-    `based on a pasuk in ${LTR_ISOLATE}(מלכים א ה:י״ב)${POP_DIRECTIONAL_ISOLATE}, describing the vastness`,
-    "fixed Melachim source"
+    `based on a pasuk in ${LTR_ISOLATE}מלכים א ה:י״ב${POP_DIRECTIONAL_ISOLATE}, describing the vastness`,
+    "Melachim source keeps book, chapter, and verse in order without parentheses"
   );
   assertNotContains(typst, "(⁧מלכים א⁩ (⁧ה⁩", "nested Melachim source parenthesis");
 });
@@ -3010,6 +3012,10 @@ test("keeps bare Tanach chapter and verse references in citation order", () => {
     `in ${LTR_ISOLATE}יחזקאל א׳:ו׳${POP_DIRECTIONAL_ISOLATE} which says`);
   assert.equal(applyTextRules("in תהלים קי״ט:ק״ה which says"),
     `in ${LTR_ISOLATE}תהלים קי״ט:ק״ה${POP_DIRECTIONAL_ISOLATE} which says`);
+  for (const book of ["מלכים א", "מלכים ב", "שמואל א", "דברי הימים ב"]) {
+    assert.equal(applyTextRules(`in ${book} ה: י״ב, describing`),
+      `in ${LTR_ISOLATE}${book} ה:י״ב${POP_DIRECTIONAL_ISOLATE}, describing`);
+  }
 });
 
 test("docx: Mussaf Yom Tov 5783 preserves Yeshaya and Yechezkel chapter-verse order", () => {

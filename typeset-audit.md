@@ -4,7 +4,7 @@ This is a review-only scan for likely visual punctuation and bidi issues in the 
 
 PDF scanned: `Files/09 - Misc/Final Sefer/Final Sefer.pdf`
 Typst scanned: `Files/09 - Misc/Final Sefer/Final Sefer.typ`
-Findings: 48 (3 high, 45 medium)
+Findings: 49 (3 high, 46 medium)
 Visual pages rendered: `typeset-audit-pages`
 
 The PDF scan uses extracted visual text, so it is useful for catching rendered punctuation surprises. The Typst scan catches raw source patterns before rendering.
@@ -65,32 +65,36 @@ The PDF scan uses extracted visual text, so it is useful for catching rendered p
   - visual: [page-0309.png](typeset-audit-pages/page-0309.png), [page-0310.png](typeset-audit-pages/page-0310.png)
   - א׳:ב׳)⁩⁩, and then it says ⁧אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם ⁦(ישעיהו נ״א:י״ב)⁩⁩ lat...
   - normalized: א׳:ב׳), and then it says אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם                  later on
-- Typst source, page 362, Mussaf Yom Tov 5783, line 11839
-  - visual: [page-0362.png](typeset-audit-pages/page-0362.png)
+- Typst source, page 361, Mussaf Yom Tov 5783, line 11834
+  - visual: [page-0361.png](typeset-audit-pages/page-0361.png)
   - ...⁧שֵׁשׁ כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד⁩ - six wings, as is brought down in ⁦ישעיהו ו׳:ב׳⁩. However, there is another pasuk in ⁦יחזקאל א׳:ו׳⁩ which says ⁧וְאַר...
   - normalized: ...כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד - six wings, as is brought down in ישעיהו ו׳:ב׳. However, there is another pasuk in יחזקאל א׳:ו׳ which says וְאַרְבַּע כְּנָפַ...
-- Typst source, page 371, Dvar Torah Pesach 5785, line 12180
-  - visual: [page-0370.png](typeset-audit-pages/page-0370.png), [page-0371.png](typeset-audit-pages/page-0371.png)
+- Typst source, page 370, Dvar Torah Pesach 5785, line 12176
+  - visual: [page-0369.png](typeset-audit-pages/page-0369.png), [page-0370.png](typeset-audit-pages/page-0370.png)
   - ...en a single line from the ⁧משנה⁩ in ‪‫מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ‬ ‫:סנהדרין‬ (ב׳:ד׳)‬ - A king has the right to break
   - normalized: ...en a single line from the משנה in מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ :סנהדרין         - A king has the right to break
-- Typst source, page 377, Pesach Sheini 5785, line 12387
-  - visual: [page-0377.png](typeset-audit-pages/page-0377.png)
+- Typst source, page 376, Pesach Sheini 5785, line 12383
+  - visual: [page-0376.png](typeset-audit-pages/page-0376.png)
   - ט׳:ז׳)⁩⁩? Why should we be left out? Why
   - normalized: ט׳:ז׳)? Why should we be left out? Why
-- Typst source, page 384, Shavuos 5784, line 12634
-  - visual: [page-0384.png](typeset-audit-pages/page-0384.png), [page-0385.png](typeset-audit-pages/page-0385.png)
+- Typst source, page 383, Shavuos 5784, line 12630
+  - visual: [page-0383.png](typeset-audit-pages/page-0383.png), [page-0384.png](typeset-audit-pages/page-0384.png)
   - א:נ״ו)⁩ that at ⁧הר סיני⁩⁦,⁩ ⁧כלל ישראל⁩ was sleeping. They went to sleep that
   - normalized: א:נ״ו) that at הר סיני, כלל ישראל was sleeping. They went to sleep that
-- Typst source, page 401, Elul 5785, line 13181
-  - visual: [page-0401.png](typeset-audit-pages/page-0401.png)
+- Typst source, page 385, Shavuos 5785, line 12693
+  - visual: [page-0385.png](typeset-audit-pages/page-0385.png), [page-0386.png](typeset-audit-pages/page-0386.png)
+  - ⁧שיר השירים⁩. He mentions a fascinating ⁧מדרש⁩ based on a pasuk in ⁦מלכים א ה:י״ב⁩, describing the vastness of ⁦שלמה המלך'⁩s wisdom. The ⁧נביא⁩ says, ⁧וַי...
+  - normalized: שיר השירים. He mentions a fascinating מדרש based on a pasuk in מלכים א ה:י״ב, describing the vastness of שלמה המלך's wisdom. The נביא says, וַיְדַבֵּר שְׁ...
+- Typst source, page 400, Elul 5785, line 13177
+  - visual: [page-0400.png](typeset-audit-pages/page-0400.png)
   - כ״ז:ד׳)⁩⁩. What does ⁧דוד המלך⁩ mean by ⁧כׇּל יְמֵי חַיַּי⁩⁦?⁩
   - normalized: כ״ז:ד׳). What does דוד המלך mean by כׇּל יְמֵי חַיַּי?
-- Typst source, page 457, Krovitz, line 15081
-  - visual: [page-0457.png](typeset-audit-pages/page-0457.png)
+- Typst source, page 456, Krovitz, line 15077
+  - visual: [page-0456.png](typeset-audit-pages/page-0456.png)
   - קי״ב:ב׳)⁩
   - normalized: קי״ב:ב׳)
-- Typst source, page 465, Purim 5785, line 15301
-  - visual: [page-0465.png](typeset-audit-pages/page-0465.png), [page-0466.png](typeset-audit-pages/page-0466.png)
+- Typst source, page 464, Purim 5785, line 15297
+  - visual: [page-0464.png](typeset-audit-pages/page-0464.png), [page-0465.png](typeset-audit-pages/page-0465.png)
   - this connection mean? He brings a ⁧פסוק⁩ from ⁦שמות ד:י״ד⁩: ⁧וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ⁩.
   - normalized: this connection mean? He brings a פסוק from שמות ד:י״ד: וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ.
 ## MEDIUM - quote surrounded by spaces
@@ -171,14 +175,14 @@ The PDF scan uses extracted visual text, so it is useful for catching rendered p
   - visual: [page-0305.png](typeset-audit-pages/page-0305.png)
   - young man answered, “⁧‫ ⁩אליהו הנביא‬came to me and told me that the ⁦‫ ב״ח‬is in
   - normalized: young man answered, “ אליהו הנביאcame to me and told me that the  ב״חis in
-- PDF visual text, page 457, Krovitz, line 9
-  - visual: [page-0457.png](typeset-audit-pages/page-0457.png)
+- PDF visual text, page 456, Krovitz, line 9
+  - visual: [page-0456.png](typeset-audit-pages/page-0456.png)
   - answer “⁧‫ ⁩קרובץ‬is ⁧‫קרובץ לפורים‬,⁩ it’s the thing that we say on ⁧‫⁩פורים‬.” But what
   - normalized: answer “ קרובץis קרובץ לפורים, it’s the thing that we say on פורים.” But what
 ## MEDIUM - space before punctuation in Typst source
 
-- Typst source, page 371, Dvar Torah Pesach 5785, line 12180
-  - visual: [page-0370.png](typeset-audit-pages/page-0370.png), [page-0371.png](typeset-audit-pages/page-0371.png)
+- Typst source, page 370, Dvar Torah Pesach 5785, line 12176
+  - visual: [page-0369.png](typeset-audit-pages/page-0369.png), [page-0370.png](typeset-audit-pages/page-0370.png)
   - ...tten a single line from the ⁧משנה⁩ in ‪‫מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ‬ ‫:סנהדרין‬ (ב׳:ד׳)‬ - A king has the right to break
   - normalized: ...tten a single line from the משנה in מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ :סנהדרין (ב׳:ד׳) - A king has the right to break
 ## MEDIUM - space before sentence punctuation
@@ -202,11 +206,11 @@ The PDF scan uses extracted visual text, so it is useful for catching rendered p
   - visual: [page-0305.png](typeset-audit-pages/page-0305.png)
   - are you not coming to give a ⁧‫ ⁩שלום עליכם‬to my father-in-law the ⁦‫ ?”⁩ב״ח‬The
   - normalized: are you not coming to give a  שלום עליכםto my father-in-law the  ?”ב״חThe
-- PDF visual text, page 422, Sukkos 5786, line 21
-  - visual: [page-0422.png](typeset-audit-pages/page-0422.png)
+- PDF visual text, page 421, Sukkos 5786, line 21
+  - visual: [page-0421.png](typeset-audit-pages/page-0421.png)
   - Why specifically this “easy ⁧‫?”⁩מצוה‬
   - normalized: Why specifically this “easy ?”מצוה
-- PDF visual text, page 463, the    מגילה ,  there must be an exact midpoint, which represents the point of, line 26
-  - visual: [page-0463.png](typeset-audit-pages/page-0463.png)
+- PDF visual text, page 462, the    מגילה ,  there must be an exact midpoint, which represents the point of, line 26
+  - visual: [page-0462.png](typeset-audit-pages/page-0462.png)
   - words of this ⁧‫ !⁩ׇמׇמ ְר ֳּד ַכי ַהְּיהּוִד י⁧ ?⁩פסוק‬Until ⁦‫⁩’מרדכי‬s name is spoken here by...
   - normalized: words of this  !ׇמׇמ ְר ֳּד ַכי ַהְּיהּוִד י פסוק?Until ’מרדכיs name is spoken here by the

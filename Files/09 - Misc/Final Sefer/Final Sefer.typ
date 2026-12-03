@@ -9545,7 +9545,7 @@ In the ⁧גמרא⁩ it brings a slightly different version of the ⁧לשון�
 says, ⁧כְּדֵי שֶׁיִּתְפַּלְּלוּ עַל בְּנֵיהֶם שֶׁלֹּא יָמוּתוּ⁩⁦,⁩ that they should daven that they
 shouldn't die.
 
-The ⁧גמרא⁩ is ⁧מדייק⁩ and asks a simple question: Why is the ⁧רוצח⁩ leaving
+The ⁧גמרא⁩ is ⁧מדייק⁩ and asks a simple question: Why was the ⁦רוצח'⁩s leaving
 the ⁧ערי מקלט⁩ dependent on the ⁧כהן גדול⁩⁦?⁩ The answer that's given is ⁧שֶׁהָיָה לָהֶן לְבַקֵּשׁ רַחֲמִים עַל דּוֹרָן וְלֹא בִּקְּשׁוּ⁩ - That the ⁧כהן גדול⁩ was not strong
 enough in his ⁧תפילות⁩. He was not intense enough in his ⁧תפילות⁩ to ensure
 that such an accident would not happen. This is the ⁧חיוב⁩⁦,⁩ the
@@ -9561,8 +9561,8 @@ had to go and prepare the food.
 ⁧רב מאיר חדש⁩⁦,⁩ a famous ⁧רב⁩ of the previous generation, was a ⁧משגיח⁩ in the
 ⁧חברון ישיבה⁩⁦,⁩ would speak to the ⁧תלמידים⁩. He spoke at the time of the war
 of independence in ⁧ארץ ישראל⁩. There was tremendous loss of life. He was
-trying to be ⁧מחזק⁩ to daven for ⁧כלל ישראל⁩. “The ⁧תפילות⁩ of these ⁧עמלי התורה⁩⁦,⁩ the ⁧תלמידים⁩ who were sitting and learning, are exactly equivalent
-to the ⁧כהן גדול⁩ in the ⁧קודש הקדשים לפני ולפנים⁩⁦,⁩ as ⁦חז״ל⁩ say the words, ⁧יקרה היא מפנינים⁩⁦,⁩ famous ⁧פסוק⁩ in ⁧משלי⁩⁦,⁩ ⁧מכהן גדול ביום הכיפורים⁩. So
+trying to be ⁧מחזק⁩ them to daven for ⁧כלל ישראל⁩. “The ⁧תפילות⁩ of these ⁧עמלי התורה⁩⁦,⁩ the ⁧תלמידים⁩ who were sitting and learning, are exactly equivalent
+to the ⁧כהן גדול⁩ in the ⁧קודש הקדשים לפני ולפנים⁩⁦,⁩ as ⁦חז״ל⁩ say the words, ⁧יקרה היא מפנינים⁩⁦,⁩ the famous ⁧פסוק⁩ in ⁧משלי⁩⁦,⁩ ⁧מכהן גדול ביום הכיפורים⁩. So
 therefore you have a tremendous responsibility to fulfill that ⁧תפקיד⁩ of
 davening to save ⁧כלל ישראל⁩\.”
 
@@ -9960,7 +9960,7 @@ not to look at what ⁧הקדוש ברוך הוא⁩ gives you as a task and say
 got to do it all”, because we can't. Obviously, we can't, for so many
 reasons. However, in the ⁧ילקוט שמעוני⁩#metadata(none) <person-index-yalkut-shimoni-753> it says you shouldn't say you
 can't do it because it's too much or too hard; one must do what one can.
-They bring a ⁧משל⁩ about this. There was once a king who had a palace with
+It brings a ⁧משל⁩ about this. There was once a king who had a palace with
 beautiful gardens surrounding. In the gardens a hole opened up. The king
 hired workers to fill in the hole. One of the workers, who was not
 terribly bright, said, “There's no way I'm going to start filling in
@@ -10110,8 +10110,8 @@ Hashem. ⁧כלל ישראל⁩ in ⁧ציון⁩ cries bitterly (Yeshayahu 49:1
 a cry, a weeping: Hashem, You have forgotten us.
 
 Towards the end of the ⁧הפטרה⁩⁦,⁩ there's a ⁧פסוק⁩ which profoundly answers
-that cry. It's the next to the last ⁧פסוק⁩ of the ⁧הפטרה: הַבִּיטוּ אֶל אַבְרָהָם אֲבִיכֶם וְאֶל שָׂרָה תְּחוֹלֶלְכֶם כִּי אֶחָד קְרָאתִיו וַאֲבָרְכֵהוּ וְאַרְבֵּהוּ⁩ - Look to Avraham
-your father, and to Sarah; ⁧תְּחוֹלֶלְכֶם⁩ - who started you off, the
+that cry. It's the next to the last pasuk of the haftorah: ⁧הַבִּיטוּ אֶל אַבְרָהָם אֲבִיכֶם וְאֶל שָׂרָה תְּחוֹלֶלְכֶם כִּי אֶחָד קְרָאתִיו וַאֲבָרְכֵהוּ וְאַרְבֵּהוּ⁩ - Look to
+Avraham your father, and to Sarah; ⁧תְּחוֹלֶלְכֶם⁩ - who started you off, the
 foundation; ⁧כִּי אֶחָד קְרָאתִיו⁩ - I called them once; ⁧וַאֲבָרְכֵהוּ וְאַרְבֵּהוּ⁩ - and I
 benched them and I made them multiply.
 
@@ -10162,82 +10162,82 @@ we will see the great ⁧נחמה⁩⁦,⁩ and ⁧הלוואי משיח⁩ shou
 = Eikev 5785
 
 In ⁧פרשת עקב⁩ the ⁧מגלה עמוקות⁩ brings down a Zohar which quotes a pasuk
-from Malachi: ⁧לְיִרְאֵי ה׳ וּלְחֹשְׁבֵי שְׁמוֹ ⁦(מלאכי ג׳:ט״ז)⁩⁩. We know that
-everything in ⁧עולם הזה⁩ is temporary, but there are some things we tend
-to think of as important, inviolate, black and white - hard rules. In
-truth, they are not. Everything we see here is part of the temporary
-nature of ⁧עולם הזה⁩. One of the aspects of ⁧עולם הזה⁩ which we feel is
-inviolate is math. Math is black and white; you don't cut corners, you
-can't bend it. Indeed, ⁧חשבונות⁩ are important. But the ⁧מגלה עמוקות⁩ points
-out, from the Zohar on this pasuk ⁧וּלְחֹשְׁבֵי שְׁמוֹ⁩⁦,⁩ that all ⁧חשבונות⁩ are
-nothing other than manifestations of permutations of the ⁧שם השם⁩. As we
-know from many ⁧מפרשים⁩⁦,⁩ all of the Torah - every pasuk in the Torah - is
-a permutation of ⁦הקדוש ברוך הוא'⁩s Name. The ⁧מגלה עמוקות⁩ brings a
-fascinating ⁧ראיה⁩. The word ⁧חשבון⁩⁦,⁩ which means calculation, has the
-gematria of 366, and the term ⁦שם הוי״ה⁩ also has a gematria of 366.
+from Malachi: ⁧לְיִרְאֵי ה׳ וּלְחֹשְׁבֵי שְׁמוֹ ⁦(מלאכי ג׳:ט״ז)⁩⁩. We know that everything
+in ⁧עולם הזה⁩ is temporary, but there are some things we tend to think of
+as important, inviolate, black-and-white hard rules. In truth, they are
+not. Everything we see here is part of the temporary nature of ⁧עולם הזה⁩.
+One of the aspects of ⁧עולם הזה⁩ which we feel is inviolate is math. Math
+is black and white; you don't cut corners, you can't bend it. Indeed, ⁧חשבונות⁩ are important. But the ⁧מגלה עמוקות⁩ points out, from the Zohar on
+this pasuk ⁧וּלְחֹשְׁבֵי שְׁמוֹ⁩⁦,⁩ that all ⁧חשבונות⁩ are nothing, except for one
+type: the manifestations and permutations of the ⁧שם השם⁩. As we know from
+many ⁧מפרשים⁩⁦,⁩ all of the Torah - every pasuk in the Torah - is a
+permutation of ⁦הקדוש ברוך הוא'⁩s Name.
 
-\[As I've mentioned previously, there was once a medical journal cover -
-printed in honor of ⁧ימים נוראים⁩⁦,⁩ as I recall - with a picture of an ⁧ארון קודש⁩⁦,⁩ and across the top it said ⁧שויתי השם לנגדי תמיד⁩⁦,⁩ with ⁧י ק ו ק⁩
-printed there. This was on a publication destined to be thrown out! I
-immediately wrote to the journal, offering to collect these covers and
-put them into ⁧שמות⁩. A few people took me up on the offer, and I was able
-to save the ⁧שם השם⁩ from being discarded.\]
-
-There is a sefer called ⁧אהבת תורה⁩⁦,⁩ #metadata(none) <person-index-ahavas-torah-756> which quotes the words of the ⁧מגלה עמוקות⁩ as brought in the sefer ⁧אוצר פלאות התורה⁩.#metadata(none) <person-index-otzer-plo-os-hatorah-761> He writes that the
-words of the ⁧מגלה עמוקות⁩ made such an impression on him that he wanted
-to understand more, and to do a ⁧חשבון⁩ himself. The author of ⁧אהבת תורה⁩#metadata(none) <person-index-ahavas-torah-757>
-was ⁧הגאון רב פנחס זלמן סגל⁩⁦,⁩ #metadata(none) <person-index-r-pinchas-zalman-segol-762> who lived in Poland and was born in Krakow
-in the year ⁦ת״ר⁩. He gives a short biography of ⁧רב פנחס זלמן סגל⁩⁦,⁩ as ⁧אהבת תורה⁩#metadata(none) <person-index-ahavas-torah-758> is not a well-known sefer. He writes that he wanted to know how
-many times the Name ⁦הוי״ה⁩ / ⁧י ק ו ק⁩ appears in the Torah. So, what did
-he do? He sat down and counted every instance from ⁧בראשית⁩ to ⁧וזאת הברכה⁩⁦,⁩ and came up with a number which, as he notes, almost no one knows. I've
-asked many people since I read this, and not one person has even come
-close. The answer is 1,820. He then asked a fascinating question: which
-⁧פרשה⁩ in the Torah contains the most appearances of ⁧שם הוי״ה⁩⁦?⁩ So far, my
-batting average is 100% - no one I've asked has gotten it right. And
-I've asked some pretty ⁦חשוב'ע⁩ people. The answer is this week's ⁧פרשה⁩⁦,⁩ ⁧פרשת עקב⁩⁦,⁩ which has 93 occurrences. That's just an interesting aside -
-nothing you have to know, but certainly worth being aware of. I am 77
-years old, and I had never heard this before. All of you who are younger
-now have the ⁧זכות⁩ to know it earlier in life.
+The ⁧מגלה עמוקות⁩ brings a fascinating ⁧ראיה⁩. The word ⁧חשבון⁩⁦,⁩ which means
+calculation, has the gematria of 366, and the term ⁦שם הוי״ה⁩ also has a
+gematria of 366. There is a sefer called ⁧אהבת תורה⁩⁦,⁩ #metadata(none) <person-index-ahavas-torah-756> which quotes the
+words of the ⁧מגלה עמוקות⁩ as brought in the sefer ⁧אוצר פלאות התורה⁩.#metadata(none) <person-index-otzer-plo-os-hatorah-761> He
+writes that the words of the ⁧מגלה עמוקות⁩ made such an impression on him
+that he wanted to understand more, and to do a ⁧חשבון⁩ himself. The author
+of ⁧אהבת תורה⁩#metadata(none) <person-index-ahavas-torah-757> was ⁧הגאון רב פנחס זלמן סגל⁩⁦,⁩ #metadata(none) <person-index-r-pinchas-zalman-segol-762> who lived in Poland and was
+born in Krakow in the year ⁦ת״ר⁩ (1840). As ⁧אהבת תורה⁩#metadata(none) <person-index-ahavas-torah-758> is not a well-known
+sefer, the quote includes a brief biography of ⁧רב פנחס זלמן סגל⁩⁦,⁩ noting
+how he felt inspired discover how many times the Name ⁦הוי״ה⁩ / ⁧י ק ו ק⁩
+appears in the Torah. So, what did he do? He sat down and counted every
+instance from ⁧בראשית⁩ to ⁧וזאת הברכה⁩⁦,⁩ and came up with a number which, as
+he notes, almost no one knows. I've asked many people since I read this, and not one person has even come close. The answer is 1,820. He then
+asked a fascinating question: which parsha in the Torah contains the
+most appearances of ⁧שם הוי״ה⁩⁦?⁩ So far, my batting average is 100% - no
+one I've asked has gotten it right. And I've asked some pretty ⁦חשוב'ע⁩
+people. The answer is this week's parsha, ⁧פרשת עקב⁩⁦,⁩ which has 93
+occurrences. That's just an interesting aside - nothing you have to
+know, but certainly worth being aware of. I am 77 years old, and I had
+never heard this before. All of you who are younger now have the ⁧זכות⁩ to
+know it earlier in life.
 
 Another sefer of repute is the ⁧ספר אפריון⁩ from R’ Shlomo Ganzfried.#metadata(none) <person-index-r-shlomo-ganzfried-759> In
-our ⁧פרשה⁩⁦,⁩ there's a pasuk discussing many aspects of ⁦הקדוש ברוך הוא'⁩s
-dealings with us. In ⁧פרשת עקב, פרק ז, פסוק ט״ו: וְהֵסִיר ה׳ מִמְּךָ כׇּל חֹלִי וְכׇל מַדְוֵי מִצְרַיִם הָרָעִים אֲשֶׁר יָדַעְתָּ לֹא יְשִׂימָם בָּךְ וּנְתָנָם בְּכׇל שֹׂנְאֶיךָ⁩ - Hashem says: I
-will take away all of the illnesses of the world from you, and I will
-place them upon your enemies. The ⁧ספר אפריון⁩ makes a sharp insight into
-the seemingly straightforward phrase ⁧לֹא יְשִׂימָם בָּךְ וּנְתָנָם בְּכׇל שֹׂנְאֶיךָ⁩. There
-are two terms here - ⁧שימה⁩ and ⁧נתינה⁩ - and he immediately notes the
-distinction. He says that ⁧שימה⁩ refers to something temporary, not meant
-to stay forever. He brings a proof from ⁧פרשת ראה⁩⁦,⁩ where the Torah
-commands the destruction of all avodah zara upon entering Eretz
-Yisrael: ⁧וְנִתַּצְתֶּם אֶת מִזְבְּחֹתָם \... וְאִבַּדְתֶּם אֶת שְׁמָם מִן הַמָּקוֹם הַהוּא⁩. The next
-pasuk there says: ⁧כִּי אִם אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה׳ \... לָשׂוּם אֶת שְׁמוֹ שָׁם⁩. The
-⁧כלי יקר⁩#metadata(none) <person-index-kli-yakar-760> explains that this is referring to ⁧משכן שילה⁩⁦,⁩ not the ⁧בית המקדש⁩⁦,⁩ which we hope will be permanent. Even ⁧משכן שילה⁩ was not permanent
-because of our ⁧עבירות⁩. This is another proof that ⁧שימה⁩ is temporary.
-Other uses of ⁧שימה⁩ in Tanach similarly indicate something that exists
-only for a set time. However, ⁧נתינה⁩ is permanent. For example (7:15)
-⁧וּנְתָנָם בְּכׇל שֹׂנְאֶיךָ⁩ - that is ongoing. They do not retain all their
-illnesses or all the ⁧קללות⁩. When Hashem says ⁧ונתתי גשמיכם בעיתם⁩⁦,⁩ or in
-shema ⁧ונתתי מטר ארצכם בעיתו⁩⁦,⁩ these are permanent commitments. ⁧נתינת התורה, מתן תורה⁩ - these are lasting. There are many ⁧ראיות⁩ to this
-distinction. In a negative example, ⁧ונתן בידה⁩ in the case of a ⁧גט⁩ - once
-given, it is permanent. It completely severs the marriage. The same
-point holds: ⁧נתינה⁩ is enduring.
+our parsha, there's a pasuk discussing many aspects of ⁦הקדוש ברוך הוא'⁩s
+dealings with us. ⁧פרק ז, פסוק ט״ו: וְהֵסִיר ה׳ מִמְּךָ כׇּל חֹלִי וְכׇל מַדְוֵי מִצְרַיִם הָרָעִים אֲשֶׁר יָדַעְתָּ לֹא יְשִׂימָם בָּךְ וּנְתָנָם בְּכׇל שֹׂנְאֶיךָ⁩ - Hashem says: I will take
+away all of the illnesses of the world from you, and I will place them
+upon your enemies. The ⁧ספר אפריון⁩ has a sharp insight into the seemingly
+straightforward phrase ⁧לֹא יְשִׂימָם בָּךְ וּנְתָנָם בְּכׇל שֹׂנְאֶיךָ⁩. There are two terms
+here - ⁧שימה⁩ and ⁧נתינה⁩ - and he immediately notes the distinction. He
+says that ⁧שימה⁩ refers to something temporary, not meant to stay forever.
+He brings a proof from ⁧פרשת ראה⁩⁦,⁩ where the Torah commands the
+destruction of all avodah zara upon entering Eretz Yisrael (12:3-4):
+⁧וְנִתַּצְתֶּם אֶת מִזְבְּחֹתָם \... וְאִבַּדְתֶּם אֶת שְׁמָם מִן הַמָּקוֹם הַהוּא. לֹא תַעֲשׂוּן כֵּן לַה׳ אֱלֹקֵיכֶם⁩. You must not erase Hashem's name.
 
-When ⁧הקדוש ברוך הוא⁩ gives us something, we must appreciate that it is
-forever.
+\[As I've mentioned previously, there was once a medical journal cover -
+printed in honor of the ⁧ימים נוראים⁩⁦,⁩ with a picture of an ⁧ארון קודש⁩⁦,⁩ and
+across the top it said ⁧שויתי השם לנגדי תמיד⁩⁦,⁩ with ⁧י ק ו ק⁩ printed there.
+This was on a publication destined to be thrown out! I immediately wrote
+to the journal, offering to collect these covers and put them into ⁧שמות⁩.
+A few people took me up on the offer, and I was able to save the ⁧שם השם⁩
+from being discarded. That pasuk - ⁧לֹא תַעֲשׂוּן כֵּן לַה׳ אֱלֹקֵיכֶם⁩ - is the
+source prohibiting the destruction of Hashem's name.\]
 
-Now, why is ⁧עקב בדווקא⁩ the one with most of Hashem's names? I thought
-about it. We're in the middle of the ⁧ז׳ דנחמתאּ⁩. ⁧הקדוש ברוך הוא⁩ is
-showering us with his name of ⁧רחמים⁩ in these days when we're trying to
-bring ourselves back from ⁧תשעה באב⁩. ⁧ז׳ דנחמתאּ⁩⁦,⁩ this is exactly where it
-belongs. ⁧י ק ו ק⁩⁦,⁩ the name of ⁧רחמים⁩. Hashem is showing us, “I'm giving
-you my name, use it, hear it, say it. Utilize it to its fullest
-capacity.” He didn't have that in his sefer, I thought of that myself. I
-don't know if I'm right or wrong. That's my own little ⁦בעל הבית'ישע⁩ take
-on it. But I listen to everybody's opinion including my own. Sometimes
-I'm right, sometimes I'm not. I try to do things ⁧על פי דרך התורה⁩.
+The very next pasuk continues: ⁧כִּי אִם אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה׳ \... לָשׂוּם אֶת שְׁמוֹ שָׁם⁩. The ⁧כלי יקר⁩#metadata(none) <person-index-kli-yakar-760> explains that this is referring to ⁧משכן שילה⁩⁦,⁩ not
+the ⁧בית המקדש⁩⁦,⁩ which we hope will be permanent. However, ⁧משכן שילה⁩ was
+not permanent, justifying the term ⁧שימה⁩. In contrast, ⁧נתינה⁩ is
+permanent. For example (7:15) ⁧וּנְתָנָם בְּכׇל שֹׂנְאֶיךָ⁩ - that is ongoing. Our
+enemies should keep all the illnesses in place. Another proof for this
+is found in shema: ⁧וְנָתַתִּי מְטַר ארְצְכֶם בְּעִתּוֹ⁩ and ⁧וְנָתַתִּי עֵשֶׂב בּשָׂדְךָ⁩. Hashem
+promises with the language of ⁧נתינה⁩ that the essential requirements for
+our very existence will always be provided. ⁧נתינת התורה, מתן תורה⁩ - these are lasting. There are many ⁧ראיות⁩ to this distinction. In a
+negative example, ⁧ונתן בידה⁩ in the case of a ⁧גט⁩ - once given, is
+permanent. It completely severs the marriage. The same point holds:
+⁧נתינה⁩ is enduring. Conversely, when Hashem gives us blessings with
+⁧נתינה⁩⁦,⁩ we should appreciate that they are permanent.
 
-May Hashem continue to give us ⁧ברכה והצלחה⁩ in all that we do. We should
-hear only ⁧בשרות טובות⁩⁦,⁩ and Hashem should send ⁧ישועות ונחמות⁩. ⁧ובעזרת השם⁩⁦,⁩ ⁧ביאת גואל צדק במהרה בימינו אמן⁩.
+To return to our previous idea, why is ⁧עקב בדווקא⁩ the parsha with the
+most of Hashem's names? I thought about it. We're in the middle of the
+⁧ז׳ דנחמתאּ⁩. ⁧הקדוש ברוך הוא⁩ is showering us with his name of ⁧רחמים⁩ in
+these days when we're trying to bring ourselves back from ⁧תשעה באב⁩. ⁧ז׳ דנחמתאּ⁩⁦,⁩ this is exactly where it belongs. ⁧י ק ו ק⁩⁦,⁩ representing ⁧רחמים⁩.
+Hashem is showing us, “I'm giving you my name. Utilize it to its fullest
+capacity.”
+
+B’ezras Hashem, Hashem is his ⁧רחמנות⁩ shouldaHaseHashe continue to grant
+us ⁧ברכה והצלחה⁩ in all that we do. We should hear only ⁧בשרות טובות⁩.
 
 #pagebreak()
 
@@ -10264,12 +10264,12 @@ I tell many patients, almost weekly, ⁧רְאֵה אָנֹכִי נֹתֵן ל�
 one of the biggest brachos that ⁧הקדוש ברוך הוא⁩ gives us? Today. This day
 that Hashem gave us is a tremendous bracha.
 
-The famous joke in English is that every day is a gift, that's why it's
-called the present. We have the opportunity to use each and every day to
-its fullest extent, and that opportunity is tremendous. So we should not
-lose it, we shouldn't say “I'll leave it until tomorrow”. Instead, do
-something with the day which I have today, and from that we'll get a
-⁧ברכה⁩.
+The famous saying in English is that every day is a gift, that's why
+it's called the present. We have the opportunity to use each and every
+day to its fullest extent, and that opportunity is tremendous. So we
+should not lose it, we shouldn't say “I'll leave it until tomorrow”.
+Instead, do something with the day which I have today, and from that
+we'll get a ⁧ברכה⁩.
 
 Now, ⁧הקדוש ברוך הוא⁩ always gives us ⁧ברכות⁩. So how is it possible that
 ⁧הקדוש ברוך הוא⁩ has in this pasuk ⁧ברכה וקללה⁩⁦?⁩ The ⁧פשוט פשט⁩⁦,⁩ of course, is
@@ -10420,32 +10420,27 @@ and your right is their left. Therefore, concludes R’ Berkovits, #metadata(non
 is telling us that if the rabbis are telling you that right is left, make sure you turn around, because it's your perspective that's wrong.
 
 In a similar vein, in an unrelated pasuk, right at the beginning of the
-⁧פרשה⁩⁦,⁩ it says (16:21): ⁧לֹא תִטַּע לְךָ אֲשֵׁרָה כׇּל עֵץ אֵצֶל מִזְבַּח ה׳ אֱלֹקֶיךָ אֲשֶׁר תַּעֲשֶׂה לָּךְ⁩
-\- No trees are allowed to be planted in the ⁧בית המקדש⁩. In the very next
-pasuk it says ⁧וְלֹא תָקִים לְךָ מַצֵּבָה אֲשֶׁר שָׂנֵא ה׳ אֱלֹקֶיךָ⁩. So R’ Moshe Feinstein#metadata(none) <person-index-r-moshe-feinstein-778>
-brings an incredible insight into these two ⁧פסוקים⁩⁦,⁩ especially the pasuk
-regarding ⁧מצבה⁩. What is a ⁧מצבה⁩? A ⁧מצבה⁩ is a single slab of stone. We
-know today what a ⁧מצבה⁩ is, ⁧נעבעך⁩⁦,⁩ when someone passes away, we put up a
-⁧מצבה⁩⁦,⁩ which means a single stone. What was the problem with a ⁧מצבה⁩? The
-⁧פשוט פשט⁩⁦,⁩ as well known in the ⁧גמרא⁩⁦,⁩ is that the ⁧גוים⁩ used to do their
-⁧קרבנות⁩ and bring their ⁧עבודה זרה⁩ on a ⁧מצבה⁩. R’ Moshe adds to this and
-brings a pasuk ⁦(שמות כ׳:כ״ב)⁩: ⁧מִזְבַּח אֲבָנִים תַּעֲשֶׂה לִּי⁩ - You should make a
-⁧מזבח⁩ out of ⁧אֲבָנִים⁩⁦,⁩ out of stones. What's the difference between a ⁧מזבח⁩
-of ⁧אבנים⁩ and a ⁧מצבה⁩? A ⁧מצבה⁩ is one stone. A ⁧מזבח⁩ is a number of stones.
-R’ Moshe says a ⁧מצבה⁩ represents one spot. You've done one thing; you're
-stuck in that one spot. ⁧אבנים⁩ represents steps. ⁧אבנים⁩ can represent a
-series of ⁧אבנים⁩⁦,⁩ a series of steps where you can move. Our job in our
-life is to constantly strive to move upward. A ⁧מצבה⁩ means stationary, standing still. After a person passes away, we build a ⁧מצבה⁩ because
-that's as far as he got. This is his level of accomplishment, whatever
-he accomplished, more or less, hopefully more, is what he did. The ⁧מצבה⁩
-represents completion of accomplishment, and ⁧אבנים⁩ represent ongoing
-creativity. In the same vein, the gemara ⁦(ברכות סד ע״א)⁩ brings down
-what's the difference between ⁧לֵך לשלום⁩ and ⁧לֵך בשלום⁩⁦?⁩ When a person says
-to somebody ⁧לֵך בשלום⁩⁦,⁩ it's not a good thing. ⁧לֵך בשלום⁩ means that that's
-it, you have completed your job. That's not said to a living person.
-What you tell a living person is ⁧לֵך לשלום⁩ which means keep on trucking.
-A ⁧מצבה⁩ means end. It's all over. ⁧מצבה⁩ is what cemeteries are full of.
-⁧מזבח מאבנים⁩ is what we're working on, our ⁧עבודת השם⁩⁦,⁩ which is ongoing.
+⁧פרשה⁩⁦,⁩ it says (16:22): ⁧וְלֹא תָקִים לְךָ מַצֵּבָה אֲשֶׁר שָׂנֵא ה׳ אֱלֹקֶיךָ⁩. So R’ Moshe
+Feinstein#metadata(none) <person-index-r-moshe-feinstein-778> brings an incredible insight into this pasuk. What is a ⁧מצבה⁩?
+A ⁧מצבה⁩ is a single slab of stone. We know today what a ⁧מצבה⁩ is, ⁧נעבעך⁩⁦,⁩ when someone passes away, we put up a ⁧מצבה⁩⁦,⁩ which means a single stone.
+What was the problem with a ⁧מצבה⁩? The ⁧פשוט פשט⁩⁦,⁩ as well known in the
+⁧גמרא⁩⁦,⁩ is that the ⁧גוים⁩ used to do their ⁧קרבנות⁩ and bring their ⁧עבודה זרה⁩
+on a ⁧מצבה⁩. R’ Moshe adds to this and brings a pasuk ⁦(שמות כ׳:כ״ב)⁩: ⁧מִזְבַּח אֲבָנִים תַּעֲשֶׂה לִּי⁩ - You should make a ⁧מזבח⁩ out of ⁧אֲבָנִים⁩⁦,⁩ out of stones.
+What's the difference between a ⁧מזבח⁩ of ⁧אבנים⁩ and a ⁧מצבה⁩? A ⁧מצבה⁩ is one
+stone. A ⁧מזבח⁩ is a number of stones. R’ Moshe says a ⁧מצבה⁩ represents one
+spot. You've done one thing; you're stuck in that one spot. ⁧אבנים⁩
+represents steps. ⁧אבנים⁩ can represent a series of ⁧אבנים⁩⁦,⁩ a series of
+steps where you can move. Our job in our life is to constantly strive to
+move upward. A ⁧מצבה⁩ means stationary, standing still. After a person
+passes away, we build a ⁧מצבה⁩ because that's as far as he got. This is
+his level of accomplishment, whatever he accomplished, more or less, hopefully more, is what he did. The ⁧מצבה⁩ represents completion of
+accomplishment, and ⁧אבנים⁩ represent ongoing creativity. In the same
+vein, the gemara ⁦(ברכות סד ע״א)⁩ brings down what's the difference
+between ⁧לֵך לשלום⁩ and ⁧לֵך בשלום⁩⁦?⁩ When a person says to somebody ⁧לֵך בשלום⁩⁦,⁩ it's not a good thing. ⁧לֵך בשלום⁩ means that that's it, you have completed
+your job. That's not said to a living person. What you tell a living
+person is ⁧לֵך לשלום⁩ which means keep on trucking. A ⁧מצבה⁩ means end. It's
+all over. ⁧מצבה⁩ is what cemeteries are full of. ⁧מזבח מאבנים⁩ is what we're
+working on, our ⁧עבודת השם⁩⁦,⁩ which is ongoing.
 
 #pagebreak()
 
@@ -11851,7 +11846,7 @@ Which words are the two middle wings? ⁧כְּבוֹד מַלְכוּתוֹ⁩.
 saying in our ⁧תפילה⁩: we are recognizing the power of our ⁧תפילה⁩⁦,⁩ the
 power of what we do here in ⁧העולם הזה⁩. We say, ⁧הקדוש ברוך הוא, אָבִינוּ מַלְכֵּנוּ גַּלֵּה כְּבוֹד מַלְכוּתְךָ עָלֵינוּ מְהֵרָה⁩ - Bring back those two wings which have
 the words ⁧כְּבוֹד מַלְכוּתוֹ⁩⁦,⁩ and then we will be able to serve you to our
-ultimate degree in the ⁧בית המקדש, במהרה בימינו⁩.
+ultimate degree in the ⁧בית המקדש במהרה בימינו⁩.
 
 #pagebreak()
 
@@ -12008,13 +12003,14 @@ get along with him yesterday. Whoever he is, he can come to my house and
 eat with me. That is what I am accepting upon myself.” That is what ⁧כָּל דִכְפִין יֵיתֵי וְיֵיכֹל⁩ means. No matter who it is, every single Yid is
 invited. And once we internalize ⁧כָּל דִכְפִין יֵיתֵי וְיֵיכֹל⁩⁦,⁩ what do we say
 next? ⁧הָשַּׁתָּא הָכָא, לְשָׁנָה הַבָּאָה בְּאַרְעָא דְיִשְׂרָאֵל⁩ - We are here now, but next year, we will be in ⁧ארץ ישראל⁩. As you know, the first night of ⁧פסח⁩
-corresponds, through ⁦א״ת ב״ש⁩, to the first night of ⁧תשעה באב⁩. The ⁧בית המקדש⁩ was ⁧נחרב⁩ because of ⁧שנאת חינם⁩. And what are we doing tonight?
-Through acquiring ⁧דעת ה׳⁩ and allowing the ⁧ד׳ כוסות⁩ to bring out the
-⁧פנימיות⁩ of a Yid - not to get us drunk, but to remove the ⁧שנאה⁩ that
-obstructs ⁧אהבת ישראל⁩ - that is what the ⁧ד׳ כוסות⁩ accomplish. And then, we will be able to say: Next year ⁧בירושלים⁩. Through ⁧אהבת חינם⁩⁦,⁩ we will
-have the ⁧זכות⁩ to return to ⁧ארץ ישראל⁩.
+corresponds, through ⁦א״ת ב״ש⁩, to the night of ⁧תשעה באב⁩. The ⁧בית המקדש⁩
+was ⁧נחרב⁩ because of ⁧שנאת חינם⁩. And what are we doing tonight? Through
+acquiring ⁧דעת ה׳⁩ and allowing the ⁧ד׳ כוסות⁩ to bring out the ⁧פנימיות⁩ of a
+Yid - not to get us drunk, but to remove the ⁧שנאה⁩ that obstructs ⁧אהבת ישראל⁩ - that is what the ⁧ד׳ כוסות⁩ accomplish. And then, we will be able
+to say: Next year ⁧בירושלים⁩. Through ⁧אהבת חינם⁩⁦,⁩ we will have the ⁧זכות⁩ to
+return to ⁧ארץ ישראל⁩.
 
-I got a ⁧ספר⁩ about the Berdichever#metadata(none) <person-index-r-levi-yitzchok-of-berditchev-898> from Ari#metadata(none) <person-index-ari-897> by his ⁧בר מצוה⁩⁦,⁩ (#emph[Rav
+I got a ⁧ספר⁩ about the Berdichever#metadata(none) <person-index-r-levi-yitzchok-of-berditchev-898> from Ari#metadata(none) <person-index-ari-897> at his ⁧בר מצוה⁩⁦,⁩ (#emph[Rav
 Levi Yitzchok of Berditchev.]#metadata(none) <person-index-r-levi-yitzchok-of-berditchev-899> Permission granted by ArtScroll / Mesorah
 Publications) and the stories that are brought down for ⁧פסח⁩ are fabulous
 and fit right in here. It's a little bit long, but I'll try to make it
@@ -12241,9 +12237,9 @@ said to myself, 'I am not moving from here until next year, when ⁧קריאת �
 And then, suddenly, I heard it - I heard someone leining the ⁧מגילה⁩. My
 heart pounded. I rushed to the door and started banging. 'Let me in!’ I
 cried. The gatekeeper asked, 'What do you want?’ I told him, 'They're
-reading ⁧מגילה⁩!’ He responded, 'So what? It's not ⁧פורים⁩ now.’ 'True,’ I
-admitted, 'but they are reading ⁧מגילה⁩! Let me in! You must let me in!’
-The gatekeeper said, 'I will consult with my superiors, the ⁧בית דין של מעלה⁩\.’ He left, and when he returned, he told me, 'Yes, ⁧קריאת מגילה⁩
+reading the ⁧מגילה⁩!’ He responded, 'So what? It's not ⁧פורים⁩ now.’ 'True,’
+I admitted, 'but they are reading the ⁧מגילה⁩! Let me in! You must let me
+in!’ The gatekeeper said, 'I will consult with my superiors, the ⁧בית דין של מעלה⁩\.’ He left, and when he returned, he told me, 'Yes, ⁧קריאת מגילה⁩
 grants entry - but this is not the right time. Therefore, the only way
 this will work is if you go down and ask the person who is reading the
 ⁧מגילה⁩ if he agrees that you should be allowed in. If he grants
@@ -12277,8 +12273,8 @@ Have a wonderful ⁧סדר⁩⁦,⁩ and a wonderful ⁧יום טוב⁩.
 
 This was a shtickle from the Torah Anytimes Haggadah Companion#metadata(none) <person-index-torah-anytimes-921> for 5785, and I've shown it to a number of people. Each and every person I've
 shown it to has been inspired by it to such a degree that I'm willing to
-read it here to you and hopefully inspire more people, whoever has not
-yet had the opportunity to see it. It's written by Rabbi Jeremy Golker: #metadata(none) <person-index-rabbi-jeremy-golker-920>
+present it here to you and hopefully inspire anyone whoever has not yet
+had the opportunity to see it. It's written by Rabbi Jeremy Golker: #metadata(none) <person-index-rabbi-jeremy-golker-920>
 
 “At the heart of the Seder night lies a profound mission, one that
 speaks not merely to memory, but to transmission. Rabbi Hool, ⁦זצ״ל⁩, a
@@ -12352,7 +12348,7 @@ continue to carry across generations.”
 the ⁧חסד⁩ that we try to do, may ⁧הקדוש ברוך הוא⁩ have ⁧רחמנות⁩ on us and
 bring ⁧משיח צדקנו⁩⁦,⁩ so that we'll be able to bring the ⁧קרבן פסח⁩ on ⁧פסח שני⁩.
 
-By the ⁧הגדה⁩⁦,⁩ before we eat the ⁧כּוֹרֵךְ⁩ sandwich, we quote the pasuk: ⁧עַל מַצּוֹת וּמְרוֹרִים יֹאכְלֻהוּ⁩. But this pasuk is not from ⁧פרשת בא⁩⁦,⁩ where the
+In the ⁧הגדה⁩⁦,⁩ before we eat the ⁧כּוֹרֵךְ⁩ sandwich, we quote the pasuk: ⁧עַל מַצּוֹת וּמְרוֹרִים יֹאכְלֻהוּ⁩. But this pasuk is not from ⁧פרשת בא⁩⁦,⁩ where the
 original commandment of ⁧קרבן פסח⁩ is given. It actually comes from ⁧פרשת בהעלותך⁩⁦,⁩ and it's not referring to the ⁧קרבן פסח⁩ of ⁧ניסן⁩ - it's referring
 to ⁧פסח שני⁩. In ⁧פרשת בא⁩ the pasuk says (12:8): ⁧וּמַצּוֹת עַל מְרֹרִים יֹאכְלֻהוּ⁩.
 
@@ -12398,7 +12394,7 @@ Isn't he the ⁧ענו מכל האדם⁩⁦?⁩
 The Shinever Rebbe, #metadata(none) <person-index-shiniver-rebbe-925> R’ Yechezkel Shraga#metadata(none) <person-index-shiniver-rebbe-926> ⁧זכותו יגן עלינו⁩⁦,⁩ gives a
 fantastic ⁧תירוץ⁩. He says, if Moshe Rabbeinu had been relying solely on
 his own ⁧זכותים⁩⁦,⁩ he never would have spoken that way. But when he saw the
-⁧התשוקקות⁩ - the deep yearning, the burning desire - of ⁧כלל ישראל⁩ to do a
+⁧תשוקה⁩ - the deep yearning, the burning desire - of ⁧כלל ישראל⁩ to do a
 ⁧מצוה⁩⁦,⁩ he realized that their ⁧רצון⁩ was so powerful it would surely elicit
 a response from Hashem. So he said, “Wait, the ⁧רצון⁩ that you're
 expressing is so overwhelming and so powerful that this is going to
@@ -12694,7 +12690,7 @@ the ⁧יום טוב⁩ of ⁧שבועות⁩⁦,⁩ of ⁧מתן תורה⁩. R
 sefer called #emph[Festivals of Faith]#metadata(none) <person-index-festivals-of-faith-962> (Permission granted by ArtScroll
 \/ Mesorah Publications), which discusses ⁧פסח⁩⁦,⁩ ⁧שבועות⁩⁦,⁩ and the summer
 months, has a beautiful essay on the phrase ⁧בְּיוֹם חֲתֻנָּתוֹ, זֶה מַתַּן תּוֹרָה⁩ - the day of the wedding. What is this wedding? It's the ⁧חתן⁩ and ⁧כלה⁩ of
-⁧שיר השירים⁩. He mentions a fascinating ⁧מדרש⁩ based on a pasuk in ⁦(מלכים א ה:י״ב)⁩, describing the vastness of ⁦שלמה המלך'⁩s wisdom. The ⁧נביא⁩ says, ⁧וַיְדַבֵּר שְׁלֹשֶׁת אֲלָפִים מָשָׁל⁩ - he spoke 3,000 ⁧משלים⁩. So what if ⁧שלמה המלך⁩ was
+⁧שיר השירים⁩. He mentions a fascinating ⁧מדרש⁩ based on a pasuk in ⁦מלכים א ה:י״ב⁩, describing the vastness of ⁦שלמה המלך'⁩s wisdom. The ⁧נביא⁩ says, ⁧וַיְדַבֵּר שְׁלֹשֶׁת אֲלָפִים מָשָׁל⁩ - he spoke 3,000 ⁧משלים⁩. So what if ⁧שלמה המלך⁩ was
 able to come up with 3,000 ⁧משלים⁩? The Dubno Maggid#metadata(none) <person-index-dubno-maggid-961> might have had almost
 as many, if not more. What is the pasuk really telling us?
 
@@ -12853,7 +12849,7 @@ what being ⁧עולה רגל⁩ was like when the ⁧בית המקדש⁩ was s
 the ⁧בית המקדש⁩⁦,⁩ and I can feel the pain of its destruction.”
 
 Today here in America, where none of us has been able to witness the
-majesty and splendor Rav Gifter#metadata(none) <person-index-rav-gifter-973> was talking about, we must try to
+majesty and splendor to which Rav Gifter#metadata(none) <person-index-rav-gifter-973> referred, we must try to
 understand as best as we can what the destruction of the ⁧בית המקדש⁩ was
 all about. It's a tremendous undertaking to take the time to think about
 and ponder what the ⁧בית המקדש⁩ really was. We've all seen various
@@ -15504,7 +15500,7 @@ gift in His treasure house, called Shabbos, and wished to give it to ⁧כלל �
 Two questions arise. Why call it a ⁧מתנה טובה⁩⁦,⁩ when a gift is inherently
 something good? More importantly, what new gift was being announced in
 ⁧פרשת כי תשא⁩⁦?⁩ Klal Yisroel had already received the ⁧מצוה⁩ of Shabbos at
-⁧מרה⁩⁦,⁩ and it appears in the ⁧עשרת הדיברות⁩.
+⁧מרה⁩⁦,⁩ and it appears in the ⁧עשרת הדברות⁩.
 
 Other questions arise from our ⁧תפילות⁩. ⁧תוספות⁩ in ⁦סנהדרין לז ע״ב⁩, citing
 a ⁧תשובת הגאונים⁩⁦,⁩ connects the special ⁧שירה⁩ of ⁧קדושה⁩ with Shabbos. The
@@ -15598,7 +15594,7 @@ creations, but a single interconnected whole, all directed toward ⁧כבוד ש
 
 The ⁧אמרי אמת⁩⁦,⁩ #metadata(none) <person-index-imrei-emes-1175> the Gerrer Rebbe, offers a striking explanation of ⁧ישמח משה⁩. We say ⁧ושני לוחות אבנים הוריד בידו וכתוב בהם שמירת שבת⁩⁦,⁩ although
 all ten ⁧דברות⁩ were written on the ⁧לוחות⁩. We then cite ⁧ושמרו בני ישראל את השבת⁩ from ⁧פרשת כי תשא⁩ rather than quoting the commandment as it appears
-in the ⁧עשרת הדיברות⁩.
+in the ⁧עשרת הדברות⁩.
 
 The ⁧אמרי אמת⁩#metadata(none) <person-index-imrei-emes-1176> explains that when ⁧משה רבינו⁩ broke the ⁧לוחות⁩⁦,⁩ the ⁧אותיות⁩
 flew away, but the letters of ⁧שמירת שבת⁩ remained engraved. His proof is
