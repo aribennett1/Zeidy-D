@@ -1998,6 +1998,11 @@ function normalizeIsolatedPunctuationSpacing(typstContent) {
 }
 
 function applyTextRules(typstContent) {
+  // Some DOCX sources put the daf and amud before the tractate name.
+  typstContent = typstContent.replace(
+    /([א-ת]+[״"][א-ת]+)\s+(ע[״"]+[אב])\s+מסכת\s+([א-ת]+)(?=\s*:)/gu,
+    "מסכת $3 $1 $2"
+  );
   // 17 Tamuz 5785: DOCX RTL run normalization transposes these two groups.
   typstContent = typstContent.replace(
     /אֶת\s+הָעָם\s+אָרָה\s+לִּי/gu,

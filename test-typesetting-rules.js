@@ -2383,6 +2383,14 @@ test("docx: Naso 5784 repairs nested Tehillim source parenthesis", () => {
   assertNotContains(typst, "(תהילים (", "raw nested Tehillim source parenthesis");
 });
 
+test("docx: Shavuos 5783 puts the tractate before the daf and amud", () => {
+  const typst = convertedDocx("/shavuos/5783/").replace(/\s+/gu, " ");
+  assertContains(typst,
+    `${LTR_ISOLATE}מסכת יומא פ״ו ע״א${POP_DIRECTIONAL_ISOLATE}: ${RTL_ISOLATE}גְּדוֹלָה תְּשׁוּבָה`,
+    "Yoma citation keeps tractate, daf, and amud together before the quotation");
+  assertNotContains(typst, "פ״ו ע״א מסכת יומא", "reversed Yoma citation");
+});
+
 test("docx: Shavuos 5785 keeps unparenthesized Melachim source in order", () => {
   const typst = convertedDocx("/shavuos/5785/").replace(/\s+/g, " ");
 
