@@ -10235,8 +10235,7 @@ these days when we're trying to bring ourselves back from ⁧תשעה באב⁩.
 Hashem is showing us, “I'm giving you my name. Utilize it to its fullest
 capacity.”
 
-B’ezras Hashem, Hashem in his ⁧רחמנות⁩ shouldaHaseHashe continue to grant
-us ⁧ברכה והצלחה⁩ in all that we do. We should hear only ⁧בשרות טובות⁩.
+B’ezras Hashem, Hashem in his ⁧רחמנות⁩ should continue to grant us ⁧ברכה והצלחה⁩ in all that we do. We should hear only ⁧בשרות טובות⁩.
 
 #pagebreak()
 

@@ -65,35 +65,35 @@ The PDF scan uses extracted visual text, so it is useful for catching rendered p
   - visual: [page-0309.png](typeset-audit-pages/page-0309.png), [page-0310.png](typeset-audit-pages/page-0310.png)
   - א׳:ב׳)⁩⁩, and then it says ⁧אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם ⁦(ישעיהו נ״א:י״ב)⁩⁩ lat...
   - normalized: א׳:ב׳), and then it says אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם                  later on
-- Typst source, page 361, Mussaf Yom Tov 5783, line 11833
+- Typst source, page 361, Mussaf Yom Tov 5783, line 11832
   - visual: [page-0361.png](typeset-audit-pages/page-0361.png)
   - ...⁧שֵׁשׁ כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד⁩ - six wings, as is brought down in ⁦ישעיהו ו׳:ב׳⁩. However, there is another pasuk in ⁦יחזקאל א׳:ו׳⁩ which says ⁧וְאַר...
   - normalized: ...כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד - six wings, as is brought down in ישעיהו ו׳:ב׳. However, there is another pasuk in יחזקאל א׳:ו׳ which says וְאַרְבַּע כְּנָפַ...
-- Typst source, page 370, Dvar Torah Pesach 5785, line 12175
+- Typst source, page 370, Dvar Torah Pesach 5785, line 12174
   - visual: [page-0369.png](typeset-audit-pages/page-0369.png), [page-0370.png](typeset-audit-pages/page-0370.png)
   - ...en a single line from the ⁧משנה⁩ in ‪‫מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ‬ ‫:סנהדרין‬ (ב׳:ד׳)‬ - A king has the right to break
   - normalized: ...en a single line from the משנה in מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ :סנהדרין         - A king has the right to break
-- Typst source, page 376, Pesach Sheini 5785, line 12382
+- Typst source, page 376, Pesach Sheini 5785, line 12381
   - visual: [page-0376.png](typeset-audit-pages/page-0376.png)
   - ט׳:ז׳)⁩⁩? Why should we be left out? Why
   - normalized: ט׳:ז׳)? Why should we be left out? Why
-- Typst source, page 383, Shavuos 5784, line 12629
+- Typst source, page 383, Shavuos 5784, line 12628
   - visual: [page-0383.png](typeset-audit-pages/page-0383.png), [page-0384.png](typeset-audit-pages/page-0384.png)
   - א:נ״ו)⁩ that at ⁧הר סיני⁩⁦,⁩ ⁧כלל ישראל⁩ was sleeping. They went to sleep that
   - normalized: א:נ״ו) that at הר סיני, כלל ישראל was sleeping. They went to sleep that
-- Typst source, page 385, Shavuos 5785, line 12692
+- Typst source, page 385, Shavuos 5785, line 12691
   - visual: [page-0385.png](typeset-audit-pages/page-0385.png), [page-0386.png](typeset-audit-pages/page-0386.png)
   - ⁧שיר השירים⁩. He mentions a fascinating ⁧מדרש⁩ based on a pasuk in ⁦מלכים א ה:י״ב⁩, describing the vastness of ⁦שלמה המלך'⁩s wisdom. The ⁧נביא⁩ says, ⁧וַי...
   - normalized: שיר השירים. He mentions a fascinating מדרש based on a pasuk in מלכים א ה:י״ב, describing the vastness of שלמה המלך's wisdom. The נביא says, וַיְדַבֵּר שְׁ...
-- Typst source, page 400, Elul 5785, line 13176
+- Typst source, page 400, Elul 5785, line 13175
   - visual: [page-0400.png](typeset-audit-pages/page-0400.png)
   - כ״ז:ד׳)⁩⁩. What does ⁧דוד המלך⁩ mean by ⁧כׇּל יְמֵי חַיַּי⁩⁦?⁩
   - normalized: כ״ז:ד׳). What does דוד המלך mean by כׇּל יְמֵי חַיַּי?
-- Typst source, page 456, Krovitz, line 15076
+- Typst source, page 456, Krovitz, line 15075
   - visual: [page-0456.png](typeset-audit-pages/page-0456.png)
   - קי״ב:ב׳)⁩
   - normalized: קי״ב:ב׳)
-- Typst source, page 464, Purim 5785, line 15296
+- Typst source, page 464, Purim 5785, line 15295
   - visual: [page-0464.png](typeset-audit-pages/page-0464.png), [page-0465.png](typeset-audit-pages/page-0465.png)
   - this connection mean? He brings a ⁧פסוק⁩ from ⁦שמות ד:י״ד⁩: ⁧וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ⁩.
   - normalized: this connection mean? He brings a פסוק from שמות ד:י״ד: וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ.
@@ -181,7 +181,7 @@ The PDF scan uses extracted visual text, so it is useful for catching rendered p
   - normalized: answer “ קרובץis קרובץ לפורים, it’s the thing that we say on פורים.” But what
 ## MEDIUM - space before punctuation in Typst source
 
-- Typst source, page 370, Dvar Torah Pesach 5785, line 12175
+- Typst source, page 370, Dvar Torah Pesach 5785, line 12174
   - visual: [page-0369.png](typeset-audit-pages/page-0369.png), [page-0370.png](typeset-audit-pages/page-0370.png)
   - ...tten a single line from the ⁧משנה⁩ in ‪‫מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ‬ ‫:סנהדרין‬ (ב׳:ד׳)‬ - A king has the right to break
   - normalized: ...tten a single line from the משנה in מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ :סנהדרין (ב׳:ד׳) - A king has the right to break
