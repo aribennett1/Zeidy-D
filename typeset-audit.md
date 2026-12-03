@@ -49,51 +49,51 @@ The PDF scan uses extracted visual text, so it is useful for catching rendered p
   - visual: [page-0182.png](typeset-audit-pages/page-0182.png), [page-0183.png](typeset-audit-pages/page-0183.png), [page-0184.png](typeset-audit-pages/page-0184.png)
   - ⁧לבוש⁩⁦,⁩ a ⁧סכַך⁩⁦,⁩ for the ⁧נשמה⁩. The ⁧פסוק⁩ in ⁦איוב י׳:י״א⁩ describes this: ⁧עוֹר וּבָשָׂר תַּלְבִּישֵׁנִי וּבַעֲצָמוֹת וְג...
   - normalized: לבוש, a סכַך, for the נשמה. The פסוק in איוב י׳:י״א describes this: עוֹר וּבָשָׂר תַּלְבִּישֵׁנִי וּבַעֲצָמוֹת וְגִידִים תְּשֹׂכְ...
-- Typst source, page 286, Pinchas 5785, line 9326
+- Typst source, page 286, Pinchas 5785, line 9325
   - visual: [page-0286.png](typeset-audit-pages/page-0286.png), [page-0287.png](typeset-audit-pages/page-0287.png)
   - א׳:ג׳)⁩: ⁧וַיְצַו אֶת שְׁלֹמֹה בְנוֹ לֵאמֹר אָנֹכִי הֹלֵךְ בְּדֶרֶךְ כׇּל הָאָרֶץ⁩ -...
   - normalized: א׳:ג׳): וַיְצַו אֶת שְׁלֹמֹה בְנוֹ לֵאמֹר אָנֹכִי הֹלֵךְ בְּדֶרֶךְ כׇּל הָאָרֶץ - I'...
-- Typst source, page 293, Matos-Maasei 5785, line 9541
+- Typst source, page 293, Matos-Maasei 5785, line 9540
   - visual: [page-0293.png](typeset-audit-pages/page-0293.png), [page-0294.png](typeset-audit-pages/page-0294.png)
   - shouldn't daven that her son would die. It's brought down in ⁦מכות ב:ו⁩:
   - normalized: shouldn't daven that her son would die. It's brought down in מכות ב:ו:
-- Typst source, page 297, Devarim 5784, line 9716
+- Typst source, page 297, Devarim 5784, line 9715
   - visual: [page-0297.png](typeset-audit-pages/page-0297.png)
   - pasuk in ⁦זכריה א׳:ט״ז⁩: ⁧שַׁבְתִּי לִירוּשָׁלַם בְּרַחֲמִים⁩. Another is what we say three
   - normalized: pasuk in זכריה א׳:ט״ז: שַׁבְתִּי לִירוּשָׁלַם בְּרַחֲמִים. Another is what we say three
-- Typst source, page 309, Eikev 5784, line 10127
+- Typst source, page 309, Eikev 5784, line 10126
   - visual: [page-0309.png](typeset-audit-pages/page-0309.png), [page-0310.png](typeset-audit-pages/page-0310.png)
   - א׳:ב׳)⁩⁩, and then it says ⁧אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם ⁦(ישעיהו נ״א:י״ב)⁩⁩ lat...
   - normalized: א׳:ב׳), and then it says אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם                  later on
-- Typst source, page 361, Mussaf Yom Tov 5783, line 11834
+- Typst source, page 361, Mussaf Yom Tov 5783, line 11833
   - visual: [page-0361.png](typeset-audit-pages/page-0361.png)
   - ...⁧שֵׁשׁ כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד⁩ - six wings, as is brought down in ⁦ישעיהו ו׳:ב׳⁩. However, there is another pasuk in ⁦יחזקאל א׳:ו׳⁩ which says ⁧וְאַר...
   - normalized: ...כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד - six wings, as is brought down in ישעיהו ו׳:ב׳. However, there is another pasuk in יחזקאל א׳:ו׳ which says וְאַרְבַּע כְּנָפַ...
-- Typst source, page 370, Dvar Torah Pesach 5785, line 12176
+- Typst source, page 370, Dvar Torah Pesach 5785, line 12175
   - visual: [page-0369.png](typeset-audit-pages/page-0369.png), [page-0370.png](typeset-audit-pages/page-0370.png)
   - ...en a single line from the ⁧משנה⁩ in ‪‫מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ‬ ‫:סנהדרין‬ (ב׳:ד׳)‬ - A king has the right to break
   - normalized: ...en a single line from the משנה in מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ :סנהדרין         - A king has the right to break
-- Typst source, page 376, Pesach Sheini 5785, line 12383
+- Typst source, page 376, Pesach Sheini 5785, line 12382
   - visual: [page-0376.png](typeset-audit-pages/page-0376.png)
   - ט׳:ז׳)⁩⁩? Why should we be left out? Why
   - normalized: ט׳:ז׳)? Why should we be left out? Why
-- Typst source, page 383, Shavuos 5784, line 12630
+- Typst source, page 383, Shavuos 5784, line 12629
   - visual: [page-0383.png](typeset-audit-pages/page-0383.png), [page-0384.png](typeset-audit-pages/page-0384.png)
   - א:נ״ו)⁩ that at ⁧הר סיני⁩⁦,⁩ ⁧כלל ישראל⁩ was sleeping. They went to sleep that
   - normalized: א:נ״ו) that at הר סיני, כלל ישראל was sleeping. They went to sleep that
-- Typst source, page 385, Shavuos 5785, line 12693
+- Typst source, page 385, Shavuos 5785, line 12692
   - visual: [page-0385.png](typeset-audit-pages/page-0385.png), [page-0386.png](typeset-audit-pages/page-0386.png)
   - ⁧שיר השירים⁩. He mentions a fascinating ⁧מדרש⁩ based on a pasuk in ⁦מלכים א ה:י״ב⁩, describing the vastness of ⁦שלמה המלך'⁩s wisdom. The ⁧נביא⁩ says, ⁧וַי...
   - normalized: שיר השירים. He mentions a fascinating מדרש based on a pasuk in מלכים א ה:י״ב, describing the vastness of שלמה המלך's wisdom. The נביא says, וַיְדַבֵּר שְׁ...
-- Typst source, page 400, Elul 5785, line 13177
+- Typst source, page 400, Elul 5785, line 13176
   - visual: [page-0400.png](typeset-audit-pages/page-0400.png)
   - כ״ז:ד׳)⁩⁩. What does ⁧דוד המלך⁩ mean by ⁧כׇּל יְמֵי חַיַּי⁩⁦?⁩
   - normalized: כ״ז:ד׳). What does דוד המלך mean by כׇּל יְמֵי חַיַּי?
-- Typst source, page 456, Krovitz, line 15077
+- Typst source, page 456, Krovitz, line 15076
   - visual: [page-0456.png](typeset-audit-pages/page-0456.png)
   - קי״ב:ב׳)⁩
   - normalized: קי״ב:ב׳)
-- Typst source, page 464, Purim 5785, line 15297
+- Typst source, page 464, Purim 5785, line 15296
   - visual: [page-0464.png](typeset-audit-pages/page-0464.png), [page-0465.png](typeset-audit-pages/page-0465.png)
   - this connection mean? He brings a ⁧פסוק⁩ from ⁦שמות ד:י״ד⁩: ⁧וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ⁩.
   - normalized: this connection mean? He brings a פסוק from שמות ד:י״ד: וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ.
@@ -181,7 +181,7 @@ The PDF scan uses extracted visual text, so it is useful for catching rendered p
   - normalized: answer “ קרובץis קרובץ לפורים, it’s the thing that we say on פורים.” But what
 ## MEDIUM - space before punctuation in Typst source
 
-- Typst source, page 370, Dvar Torah Pesach 5785, line 12176
+- Typst source, page 370, Dvar Torah Pesach 5785, line 12175
   - visual: [page-0369.png](typeset-audit-pages/page-0369.png), [page-0370.png](typeset-audit-pages/page-0370.png)
   - ...tten a single line from the ⁧משנה⁩ in ‪‫מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ‬ ‫:סנהדרין‬ (ב׳:ד׳)‬ - A king has the right to break
   - normalized: ...tten a single line from the משנה in מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ :סנהדרין (ב׳:ד׳) - A king has the right to break

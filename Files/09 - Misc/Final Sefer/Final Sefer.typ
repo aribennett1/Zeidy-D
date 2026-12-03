@@ -8445,8 +8445,7 @@ people who come to visit him should do ⁧תשובה⁩ as well. But the ⁧ספ
 ⁧תשובה⁩. The ⁧עדת קרח⁩ were ⁧חוֹטֵא ומַּחֲטִיא אֶת הָרַבִּים⁩⁦,⁩ and we know that the
 Mishna in Pirkei Avos (5:18) says anybody who falls into that category
 ⁧אֵין מַסְפִּיקִין בְּיָדוֹ לַעֲשׂוֹת תְּשׁוּבָה⁩. Therefore, it would not be proper for them
-to get a regular a ⁧מיתה⁩. That's why Moshe said ⁧וּפְקֻדַּת כׇּל הָאָדָם יִפָּקֵד עֲלֵיהֶם⁩
-\- if they're going to get sick and die a natural death, then Hashem did
+to get a regular ⁧מיתה⁩. That's why Moshe said ⁧וּפְקֻדַּת כׇּל הָאָדָם יִפָּקֵד עֲלֵיהֶם⁩ - if they're going to get sick and die a natural death, then Hashem did
 not send me. However, if they die suddenly and unnaturally, that's a
 ⁧סימן⁩ that they are truly ⁧רשעים⁩⁦,⁩ truly ⁧חוטאים ומחטיאי הרבים⁩.
 
@@ -10115,7 +10114,7 @@ Avraham your father, and to Sarah; ⁧תְּחוֹלֶלְכֶם⁩ - who starte
 foundation; ⁧כִּי אֶחָד קְרָאתִיו⁩ - I called them once; ⁧וַאֲבָרְכֵהוּ וְאַרְבֵּהוּ⁩ - and I
 benched them and I made them multiply.
 
-The sefer ⁧צוארי חלל⁩⁦,⁩ from the ⁧מעינה של תורה⁩⁦,⁩ #metadata(none) <person-index-m-eino-shel-torah-755> brings in the name of Rav
+The sefer ⁧צוארי שלל⁩⁦,⁩ from the ⁧מעינה של תורה⁩⁦,⁩ #metadata(none) <person-index-m-eino-shel-torah-755> brings in the name of Rav
 Aharon ben Chaim from Izmir, the ⁧איזמירער חסידישע רבי⁩⁦,⁩ a fascinating
 insight from the ⁧מדרש⁩. He explains that any place in ⁦תנ״ך⁩ where it uses
 the expression ⁧אין לה⁩⁦,⁩ it means ⁧אין לה⁩ now, but in the future she will
@@ -10182,7 +10181,7 @@ that he wanted to understand more, and to do a ⁧חשבון⁩ himself. The aut
 of ⁧אהבת תורה⁩#metadata(none) <person-index-ahavas-torah-757> was ⁧הגאון רב פנחס זלמן סגל⁩⁦,⁩ #metadata(none) <person-index-r-pinchas-zalman-segol-762> who lived in Poland and was
 born in Krakow in the year ⁦ת״ר⁩ (1840). As ⁧אהבת תורה⁩#metadata(none) <person-index-ahavas-torah-758> is not a well-known
 sefer, the quote includes a brief biography of ⁧רב פנחס זלמן סגל⁩⁦,⁩ noting
-how he felt inspired discover how many times the Name ⁦הוי״ה⁩ / ⁧י ק ו ק⁩
+how he felt inspired to discover how many times the Name ⁦הוי״ה⁩ / ⁧י ק ו ק⁩
 appears in the Torah. So, what did he do? He sat down and counted every
 instance from ⁧בראשית⁩ to ⁧וזאת הברכה⁩⁦,⁩ and came up with a number which, as
 he notes, almost no one knows. I've asked many people since I read this, and not one person has even come close. The answer is 1,820. He then
@@ -10236,7 +10235,7 @@ these days when we're trying to bring ourselves back from ⁧תשעה באב⁩.
 Hashem is showing us, “I'm giving you my name. Utilize it to its fullest
 capacity.”
 
-B’ezras Hashem, Hashem is his ⁧רחמנות⁩ shouldaHaseHashe continue to grant
+B’ezras Hashem, Hashem in his ⁧רחמנות⁩ shouldaHaseHashe continue to grant
 us ⁧ברכה והצלחה⁩ in all that we do. We should hear only ⁧בשרות טובות⁩.
 
 #pagebreak()
@@ -10252,7 +10251,7 @@ us ⁧ברכה והצלחה⁩ in all that we do. We should hear only ⁧בשר�
 It is said that everything in life needs ⁧מזל⁩. The famous saying is that
 even a ⁧ספר תורה בהיכל⁩ has to have ⁧מזל⁩. Why? Because there are so many
 sifrei torah in the ⁧ארון קודש⁩⁦,⁩ and every torah wants to be used for
-leining. The one who does ⁧פסיחה⁩ has the ⁧בחירה⁩ to take out whichever
+leining. The one who does ⁧פתיחה⁩ has the ⁧בחירה⁩ to take out whichever
 torah he wants.
 
 The first pasuk in every ⁧פרשה⁩ has ⁧מזל⁩⁦,⁩ because every first pasuk of
@@ -10524,8 +10523,8 @@ and the bakery's on the right side, so your obvious question is, which
 direction are you coming from? Are you coming from this end of the
 street or that end of the street? The right-sidedness of the bakery
 depends on which end of the street you are going to enter, it depends on
-your point of your view. The same is true with whatever our ⁧חכמים⁩ tell
-us to do. We have to adjust our viewpoint in order to see the proper
+your point of view. The same is true with whatever our ⁧חכמים⁩ tell us to
+do. We have to adjust our viewpoint in order to see the proper
 direction. What is the proper viewpoint? It is the one they teach us
 from the Torah, to see things from the correct angle.
 
@@ -11668,9 +11667,9 @@ resent him for giving that ⁧מוסר⁩? And what did he do with that ⁧הו�
 in mind? ⁧וזאת הברכה⁩⁦,⁩ he gave them a ⁧ברכה⁩. He bentched them like a father
 would bentch his children.
 
-Now, at the very end of the parshas it says ⁧וַיָּמׇת שָׁם מֹשֶׁה עֶבֶד ה׳⁩ (34:5).
-In his ⁧הספד⁩ for the ⁧חפץ חיים⁩⁦,⁩ #metadata(none) <person-index-chafetz-chaim-866> the ⁧גדול הדור⁩ of his generation - and in
-my humble opinion, the greatest leader of the 20th century - R’ Elchonon
+Now, at the very end of the parsha it says ⁧וַיָּמׇת שָׁם מֹשֶׁה עֶבֶד ה׳⁩ (34:5). In
+his ⁧הספד⁩ for the ⁧חפץ חיים⁩⁦,⁩ #metadata(none) <person-index-chafetz-chaim-866> the ⁧גדול הדור⁩ of his generation - and in my
+humble opinion, the greatest leader of the 20th century - R’ Elchonon
 Wasserman#metadata(none) <person-index-r-elchonon-wasserman-869> questioned why ⁧משה⁩⁦,⁩ the greatest person who ever lived, was
 given a ⁧הספד⁩ of only two words: ⁧עֶבֶד ה׳⁩. Surely, the one who took them
 out of ⁧מצרים⁩⁦,⁩ brought the ⁧תורה⁩ down from ⁧סיני⁩⁦,⁩ sacrificed his life for
