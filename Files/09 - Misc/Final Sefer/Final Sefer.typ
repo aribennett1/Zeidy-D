@@ -2581,15 +2581,15 @@ accomplishment that he was able to utilize ⁧מלאכים⁩ in his service.
 I recently had shoulder surgery for a torn rotator cuff - Baruch Hashem
 it was successful. I've been getting physical therapy for the last few
 months from a skillful therapist. He's a traditional Jew, proud of being
-a Jew, and a great supporter of Israel, but is basically non-observant.
-As we were having our typical chat during my physical therapy session, I
-asked him when was the last time he had put on ⁧תפילין⁩. He answered many
-years ago. I asked him if I brought him my ⁧תפילין⁩⁦,⁩ would he put them on, and he said yes. To my delight, he put them on when I came the following
-week. He recalled that the last time he had put on ⁧תפילין⁩ was with a
-Lubavitcher chassid somewhere on a street, which prompted me to praise
-R’ Menachem Mendel, the last Lubavitcher Rebbe, #metadata(none) <person-index-lubavitcher-rebbe-154> for his genius and great
-accomplishments. I mentioned that there's no city in the world that does
-not have a Lubavitcher outpost.
+a Jew, and a great supporter of Israel. As we were having our typical
+chat during my physical therapy session, I asked him when was the last
+time he had put on ⁧תפילין⁩. He answered many years ago. I asked him if I
+brought him my ⁧תפילין⁩⁦,⁩ would he put them on, and he said yes. To my
+delight, he put them on when I came the following week. He recalled that
+the last time he had put on ⁧תפילין⁩ was with a Lubavitcher chassid
+somewhere on a street, which prompted me to praise R’ Menachem Mendel, the last Lubavitcher Rebbe, #metadata(none) <person-index-lubavitcher-rebbe-154> for his genius and great accomplishments. I
+mentioned that there's no city in the world that does not have a
+Lubavitcher outpost.
 
 As I was speaking to him, I recalled a story that I knew about Dr. Allen
 Goldstein, #metadata(none) <person-index-dr-allen-goldstein-146> ⁦ז״ל⁩, a famous doctor in our neighborhood, and how he became
@@ -12271,8 +12271,8 @@ Have a wonderful ⁧סדר⁩⁦,⁩ and a wonderful ⁧יום טוב⁩.
 
 This was a shtickle from the Torah Anytimes Haggadah Companion#metadata(none) <person-index-torah-anytimes-921> for 5785, and I've shown it to a number of people. Each and every person I've
 shown it to has been inspired by it to such a degree that I'm willing to
-present it here to you and hopefully inspire anyone whoever has not yet
-had the opportunity to see it. It's written by Rabbi Jeremy Golker: #metadata(none) <person-index-rabbi-jeremy-golker-920>
+present it here to you and hopefully inspire whoever has not yet had the
+opportunity to see it. It's written by Rabbi Jeremy Golker: #metadata(none) <person-index-rabbi-jeremy-golker-920>
 
 “At the heart of the Seder night lies a profound mission, one that
 speaks not merely to memory, but to transmission. Rabbi Hool, ⁦זצ״ל⁩, a
