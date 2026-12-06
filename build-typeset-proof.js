@@ -1272,6 +1272,8 @@ function normalizeEditorialReplacements(typstContent) {
     .replace(/\bmidrash\b/giu, preserveInitialCase("medrash"))
     .replace(/\bArtscroll\b/g, "ArtScroll")
     .replace(/הקודש\s+ברוך\s+הוא/gu, "הקדוש ברוך הוא")
+    .replace(/לענית\s+דעתי/gu, "לעניות דעתי")
+    .replace(/נבוך/gu, "נעבעך")
     .replace(/קושיה/g, "קשיא");
 }
 
@@ -2234,6 +2236,13 @@ function convertDocxToTypst(entry, indexState = null) {
   );
   const indexedBody = indexState ? tagPersonIndexMentions(body, indexState) : body;
   const formattedBody = normalizeRtlBulletLists(applyTextRules(indexedBody));
+  if (entry.route === "/ki-savo/5785/") {
+    // Keep the explanatory addition after the quote in the same RTL passage.
+    return formattedBody.replace(
+      /\u2067וְאוֹתִיּוֹת פּוֹרְחוֹת\u2069\s+\\\[\u2067באויר\u2069\\\]/u,
+      `${RTL_ISOLATE}וְאוֹתִיּוֹת פּוֹרְחוֹת \\[באויר\\]${POP_DIRECTIONAL_ISOLATE}`
+    );
+  }
   if (entry.route === "/behaloscha/5784/") {
     // The English suffix belongs after the Hebrew letter in LTR order.
     return formattedBody.replace(

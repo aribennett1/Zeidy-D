@@ -1320,7 +1320,7 @@ generations, the ⁧גאולה⁩ will ultimately come in the merit of ⁧גמי
 That's what ⁦רש״י⁩#metadata(none) <person-index-rashi-48> means when he says ⁧בְּךָ חוֹתְמִין⁩⁦,⁩ he means “we will end
 with you” - in the ⁧חותמה⁩ of ⁧גלות⁩⁦,⁩ ⁦(at the end of the ⁧גלות⁩)⁩ It will only
 be ⁧בְּךָ⁩ - in merit of the ⁧גמילות חסדים⁩ of ⁧אברהם אבינו⁩⁦,⁩ and that will make
-up for ⁧נבוך⁩⁦,⁩ our failures in ⁧תורה⁩ and ⁧עבודה⁩.
+up for ⁧נעבעך⁩⁦,⁩ our failures in ⁧תורה⁩ and ⁧עבודה⁩.
 
 By the way, we still see people being ⁧מוסר נפש⁩ for ⁧תורה⁩ and ⁧עבודה⁩ today.
 Though we don't measure up to the previous generations, there are those
@@ -2765,7 +2765,7 @@ in trouble who are being attacked by someone, it can be used as a ⁧תפילה�
 that the pursuers “forget” about them and move on to a different
 focus. I personally recite both of these ⁧פסוקים⁩ (39:23 & 40:23)
 regularly - sometimes daily, sometimes weekly - along with other ⁧פסוקים⁩⁦,⁩ and Im Yirtzeh Hashem these pesukim can help us in an ⁧עת צרה⁩. The best
-thing to do in an ⁧עת צרה⁩ is to keep in mind to ⁧אֵין עוֹד מִלְבַדּו #strong[ֹ]⁩, which I've said to you before, and I still believe and hold very shtark, is the right answer for all of our ⁧צרות⁩. All the efforts we make -
+thing to do in an ⁧עת צרה⁩ is to keep in mind ⁧אֵין עוֹד מִלְבַדּו #strong[ֹ]⁩, which I've said to you before, and I still believe and hold very shtark, is the right answer for all of our ⁧צרות⁩. All the efforts we make -
 whether for ourselves, our communities, or ⁧ארץ ישראל⁩ - will only succeed
 if ⁧הקדוש ברוך הוא⁩ chooses to use them as His ⁧שליח⁩. Everything comes from
 Him, and our role is to focus on ⁧תשובה⁩⁦,⁩ and that, in turn should cause
@@ -4717,7 +4717,7 @@ what I thought was quite fascinating. And the ⁧פסוק⁩ in ⁦ישעיה ל
 ⁦רש״י⁩#metadata(none) <person-index-rashi-305> brings is: ⁧אֹהֶל בַּל יִצְעָן⁩ - a tent shall not be removed; ⁧בַּל יִסַּע יְתֵדֹתָיו⁩
 \- And the ⁧יתדות⁩ will never be taken out; ⁧לָנֶצַח⁩ - forever. So the last
 ⁦רש״י⁩#metadata(none) <person-index-rashi-306> in ⁧תרומה⁩⁦,⁩ the last word of that ⁦רש״י⁩#metadata(none) <person-index-rashi-307> is ⁧לָנֶצַח⁩⁦,⁩ forever, and I
-thought this is quite fascinating ⁦(This is my vort, ⁧לענית דעתי⁩).⁩ ⁦רש״י⁩'s#metadata(none) <person-index-rashi-308>
+thought this is quite fascinating ⁦(This is my vort, ⁧לעניות דעתי⁩).⁩ ⁦רש״י⁩'s#metadata(none) <person-index-rashi-308>
 implication here is that all this ⁧נדיבת לב⁩⁦,⁩ all the heartfelt
 generosity, was given for what? A ⁧משכן⁩ - a temporary structure that
 would only exist during the time ⁧בני ישראל⁩ were in the ⁧מדבר⁩. How could
@@ -4843,7 +4843,7 @@ to be ⁧מטהר⁩ even that which was otherwise impure. This concept may
 parallel the ⁧מדרש⁩ about ⁧עצי שיטים⁩. Just as ⁧הקב״ה⁩ commanded us to use ⁧עצי שיטים⁩ for the ⁧ארון⁩ to rectify the ⁧חטא⁩ of ⁧שיטים⁩⁦,⁩ ⁧רש״י'⁩s#metadata(none) <person-index-rashi-327> use of French
 words might have been an effort to sanctify that which was ⁧טמא⁩.
 
-This teaches us a life lesson. We have to work on improving ourselves, both our behavior and our language. We're surrounded, ⁧נבוך⁩⁦,⁩ by people
+This teaches us a life lesson. We have to work on improving ourselves, both our behavior and our language. We're surrounded, ⁧נעבעך⁩⁦,⁩ by people
 who use language which is unbelievable, and I shrink and I shudder when
 I hear how people are talking. You hear some of these young kids talking
 on the street, it's ⁧ממש⁩ a ⁧פחד⁩⁦,⁩ and what we have to do is learn from them
@@ -10958,14 +10958,14 @@ Hashem. ⁧ספר דברים⁩ are the words of ⁧משה⁩.
 
 He brings down an interesting chap on the Rambam.#metadata(none) <person-index-rambam-810> When Hashem is
 talking, you don't say “Excuse me I want to make a ⁧הוֹסָפָה⁩⁦,⁩ excuse me I
-have to go do something.” You don't interrupt Hashem. ⁧משה רבינו⁩ was ⁧משה רבינו⁩ a human being, so we can make an interruption. That is one very
-small ⁧קנייטש⁩ as to the difference between the ⁧תוכחה⁩ in ⁧בחוקותי⁩ and the
-⁧תוכחה⁩ in ⁧כי תבוא⁩. You can tell the difference; in fact he brought this
-down in the ⁧שיעור⁩⁦,⁩ all of the verbs in ⁧בחוקותי⁩ are in first person, “I
-will do this and I will do that.” That's ⁧הקדוש ברוך הוא⁩ talking. In ⁧כי תבוא⁩⁦,⁩ ⁧משה רבינו⁩ is saying “Hashem will do this and Hashem will do
-that”, it's third person. So you can see right from the format, from the
-style of the syntax of the ⁧פרשה⁩ that this is correct, what he is saying
-is true.
+have to go do something.” You don't interrupt Hashem. ⁧משה רבינו⁩ was a
+human being, so we can make an interruption. That is one very small
+⁧קנייטש⁩ as to the difference between the ⁧תוכחה⁩ in ⁧בחוקותי⁩ and the ⁧תוכחה⁩
+in ⁧כי תבוא⁩. You can tell the difference; in fact he brought this down
+in the ⁧שיעור⁩⁦,⁩ all of the verbs in ⁧בחוקותי⁩ are in first person, “I will
+do this and I will do that.” That's ⁧הקדוש ברוך הוא⁩ talking. In ⁧כי תבוא⁩⁦,⁩ ⁧משה רבינו⁩ is saying “Hashem will do this and Hashem will do that”, it's
+third person. So you can see right from the format, from the style of
+the syntax of the ⁧פרשה⁩ that this is correct, what he is saying is true.
 
 Another small ⁧נפקא מינה⁩ is that the ⁧נחמה⁩ after ⁧בחוקותי⁩ is immediately in
 the ⁧פרשה⁩. The ⁧נחמה⁩ after ⁧כי תבוא⁩ is in next week's ⁧פרשה ניצבים וילך⁩\; it
@@ -11051,7 +11051,7 @@ of the ⁧ירדן⁩.
 
 What is the purpose of telling us all of this? Rav Sheps#metadata(none) <person-index-r-simcha-sheps-821> brings down the
 ⁧גמרא⁩ in ⁧עבודה זרה⁩⁦,⁩ a tragic Gemara when they executed the ⁧תנא⁩⁦,⁩ ⁧רבי חנינא בן תרדיון⁩⁦,⁩ one of the ⁧עשרה הרוגי מלכות⁩⁦,⁩ his students asked him, ⁧רַבִּי, מָה אַתָּה רוֹאֶה⁩⁦?⁩ - What do you see? He answered, ⁧גְּוִילִין נִשְׂרָפִין⁩ - the parchment
-is being burned. However, ⁧וְאוֹתִיּוֹת פּוֹרְחוֹת⁩ \[⁧באויר⁩\] - The letters are
+is being burned. However, ⁧וְאוֹתִיּוֹת פּוֹרְחוֹת \[באויר\]⁩ - The letters are
 flying in the air.
 
 They said, “Rebbi, what will happen to us? The Torah is being burnt.” He said, “Don't be afraid. The letters are flying in the air. Those letters
@@ -13921,9 +13921,9 @@ ourselves from our homes and comfort and placing our complete trust in
 the hands of Hashem, going out into a little ⁦סוכה'לה⁩. What is this ⁧שמחה⁩
 representing, what is it related to? This ⁧שמחה⁩ is related to ⁧הכרת הטוב⁩.
 We're thanking Hashem for the ⁧ענני הכבוד⁩ and for the ⁧סוכות⁩ they had in
-⁧מצרים⁩. We're thanking Hashem for ⁧יציאת מצרים⁩⁦,⁩ of course. Through all the
-⁧דורות⁩⁦,⁩ we're thanking Hashem for all of the ⁧ניסים ונפלאות⁩ which he has
-done for us, represented by our otherworldly existence in the
+the ⁧מדבר⁩. We're thanking Hashem for ⁧יציאת מצרים⁩⁦,⁩ of course. Through all
+the ⁧דורות⁩⁦,⁩ we're thanking Hashem for all of the ⁧ניסים ונפלאות⁩ which he
+has done for us, represented by our otherworldly existence in the
 ⁧סוכה⁩\. What's going to happen when ⁧משיח⁩ comes? When ⁧משיח⁩ comes, the ⁧גוים⁩
 are going to be jealous of us. Everybody knows the ⁧מדרש⁩. The ⁧גמרא⁩ in
 ⁧עבודה זרה⁩ mentions that Hashem will tell all the nations of the world, “I'm bringing ⁧משיח⁩” and the ⁧גוים⁩ will say, “Hey, if we would have had a
