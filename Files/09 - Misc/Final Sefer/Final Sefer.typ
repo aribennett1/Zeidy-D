@@ -148,7 +148,41 @@
   it
 }
 
-#set page(header: none, footer: none)
+#set page(header: none, footer: none, foreground: none, margin: 0in)
+#image("../../../Cover/Cover.png", width: 100%, height: 100%, fit: "cover")
+#pagebreak()
+#set page(margin: (
+    inside: 0.78in,
+    outside: 0.62in,
+    top: 0.68in,
+    bottom: 0.82in,
+  ))
+#v(1fr)
+#block(width: 100%)[
+  #set text(size: 10pt)
+  #set par(justify: false, leading: 0.65em)
+  *An Anthology of Torah Insights, Stories, and Reflections*
+
+  On the Parsha, the Moadim, and Jewish Life
+
+  Dr. Leslie Bennett
+
+  #v(0.25in)
+  Copyright © 2027 Dr. Leslie Bennett
+
+  All rights reserved.
+
+  No part of this publication may be reproduced, stored in a retrieval system,
+  or transmitted in any form or by any means without prior written permission,
+  except for brief quotations in reviews and other uses permitted by law.
+
+  #v(0.15in)
+  For additional Torah insights, audio recordings, and inquiries, visit
+  #link("https://zeidyd.com")[zeidyd.com].
+
+  QR codes and links throughout this volume connect readers to related material online.
+]
+#pagebreak()
 #outline(
   title: [Contents],
   target: heading.where(level: 1),

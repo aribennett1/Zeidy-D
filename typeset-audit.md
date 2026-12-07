@@ -11,206 +11,206 @@ The PDF scan uses extracted visual text, so it is useful for catching rendered p
 
 ## HIGH - leading punctuation before Hebrew
 
-- PDF visual text, page 9, ר’ יששכר בנימין ,  I’m here with your     אייניקל Ari, who is being    מקיים כיבוד אב . [Even though there’s a whole, line 32
-  - visual: [page-0009.png](typeset-audit-pages/page-0009.png)
+- PDF visual text, page 11, ר’ יששכר בנימין ,  I’m here with your     אייניקל Ari, who is being    מקיים כיבוד אב . [Even though there’s a whole, line 32
+  - visual: [page-0011.png](typeset-audit-pages/page-0011.png)
   - children, your ⁧‫אייניקלעך‬,⁩ and your ⁧‫עיר אייניקלעך‬,⁩ all following ⁧,‫ בנים ובני בנים עוסקים בתורה ובמצוות‬,‫בדרך השם‬
   - normalized: children, your אייניקלעך, and your עיר אייניקלעך, all following , בנים ובני בנים עוסקים בתורה ובמצוותב,דרך השם
-- PDF visual text, page 175, deeply embarrassed. Not only had I failed to be   דן לכף זכות ,  but I had also not, line 19
-  - visual: [page-0175.png](typeset-audit-pages/page-0175.png)
+- PDF visual text, page 177, deeply embarrassed. Not only had I failed to be   דן לכף זכות ,  but I had also not, line 19
+  - visual: [page-0177.png](typeset-audit-pages/page-0177.png)
   - could have stood with the ⁧‫ ⁩מנין‬and mumbled under his breath ⁧,‫ ה׳ ָלָקח‬,‫ה׳ ָנַת ן‬
   - normalized: could have stood with the  מניןand mumbled under his breath , ה׳ ָלָקחה,׳ ָנַת ן
-- PDF visual text, page 219, Emor 5784, line 11
-  - visual: [page-0219.png](typeset-audit-pages/page-0219.png)
+- PDF visual text, page 221, Emor 5784, line 11
+  - visual: [page-0221.png](typeset-audit-pages/page-0221.png)
   - hardly fathom.)⁩ ⁧,‫ ַאל ִּת ְהיּו ַכֲעָבִד ים ַהְמַׁשְּמִׁשין ֶאת ָהַר ב ַעל ְמָנת ְלַקֵּבל ְּפָר...
   - normalized: hardly fathom.) , ַאל ִּת ְהיּו ַכֲעָבִד ים ַהְמַׁשְּמִׁשין ֶאת ָהַר ב ַעל ְמָנת ְלַקֵּבל ְּפָר סה,...
 ## MEDIUM - missing space after colon before Hebrew in Typst source
 
-- Typst source, page 69, Chayai Sara 5787, line 1990
-  - visual: [page-0069.png](typeset-audit-pages/page-0069.png)
+- Typst source, page 71, Chayai Sara 5787, line 2027
+  - visual: [page-0071.png](typeset-audit-pages/page-0071.png)
   - מ״ט:י״ז)⁩: ⁧אַל תִּירָא כִּי יַעֲשִׁר אִישׁ כִּי יִרְבֶּה כְּבוֹד בֵּיתוֹ⁩ - Don't be...
   - normalized: מ״ט:י״ז): אַל תִּירָא כִּי יַעֲשִׁר אִישׁ כִּי יִרְבֶּה כְּבוֹד בֵּיתוֹ - Don't be af...
-- Typst source, page 142, Mishpatim (1) 5784, line 4452
-  - visual: [page-0142.png](typeset-audit-pages/page-0142.png), [page-0143.png](typeset-audit-pages/page-0143.png)
+- Typst source, page 144, Mishpatim (1) 5784, line 4489
+  - visual: [page-0144.png](typeset-audit-pages/page-0144.png), [page-0145.png](typeset-audit-pages/page-0145.png)
   - כ״א:ל״ז)⁩: ⁧כִּי יִגְנֹב אִישׁ שׁוֹר אוֹ שֶׂה וּטְבָחוֹ אוֹ מְכָרוֹ חֲמִשָּׁה בָקָר י...
   - normalized: כ״א:ל״ז): כִּי יִגְנֹב אִישׁ שׁוֹר אוֹ שֶׂה וּטְבָחוֹ אוֹ מְכָרוֹ חֲמִשָּׁה בָקָר יְש...
-- Typst source, page 163, Ki Sisa 5783, line 5153
-  - visual: [page-0162.png](typeset-audit-pages/page-0162.png), [page-0163.png](typeset-audit-pages/page-0163.png)
+- Typst source, page 165, Ki Sisa 5783, line 5190
+  - visual: [page-0164.png](typeset-audit-pages/page-0164.png), [page-0165.png](typeset-audit-pages/page-0165.png)
   - ל״ד:ל״ג)⁩: ⁧וַיִּתֵּן עַל פָּנָיו מַסְוֶה⁩ - When ⁧משה רבינו⁩ spoke to the people, th...
   - normalized: ל״ד:ל״ג): וַיִּתֵּן עַל פָּנָיו מַסְוֶה - When משה רבינו spoke to the people, they
-- Typst source, page 182, Vayikra 5785, line 5810
-  - visual: [page-0182.png](typeset-audit-pages/page-0182.png), [page-0183.png](typeset-audit-pages/page-0183.png)
+- Typst source, page 184, Vayikra 5785, line 5847
+  - visual: [page-0184.png](typeset-audit-pages/page-0184.png), [page-0185.png](typeset-audit-pages/page-0185.png)
   - negative ⁧מצוות⁩. What is the ⁧רמז⁩ for this? The ⁧פסוק⁩ in ⁦שמות ג׳:ט״ו⁩
   - normalized: negative מצוות. What is the רמז for this? The פסוק in שמות ג׳:ט״ו
-- Typst source, page 182, Vayikra 5785, line 5821
-  - visual: [page-0182.png](typeset-audit-pages/page-0182.png), [page-0183.png](typeset-audit-pages/page-0183.png)
+- Typst source, page 184, Vayikra 5785, line 5858
+  - visual: [page-0184.png](typeset-audit-pages/page-0184.png), [page-0185.png](typeset-audit-pages/page-0185.png)
   - ⁧הקדוש ברוך הוא⁩ Himself, as the ⁧פסוק⁩ in ⁦דברים ל״ב:ט׳⁩ states: ⁧כִּי חֵלֶק ה׳ עַמּוֹ⁩. That ⁧חלק⁩ - the portion of Hashem - is...
   - normalized: הקדוש ברוך הוא Himself, as the פסוק in דברים ל״ב:ט׳ states: כִּי חֵלֶק ה׳ עַמּוֹ. That חלק - the portion of Hashem - is our נשמות....
-- Typst source, page 183, Vayikra 5785, line 5843
-  - visual: [page-0182.png](typeset-audit-pages/page-0182.png), [page-0183.png](typeset-audit-pages/page-0183.png), [page-0184.png](typeset-audit-pages/page-0184.png)
+- Typst source, page 185, Vayikra 5785, line 5880
+  - visual: [page-0184.png](typeset-audit-pages/page-0184.png), [page-0185.png](typeset-audit-pages/page-0185.png), [page-0186.png](typeset-audit-pages/page-0186.png)
   - ⁧לבוש⁩⁦,⁩ a ⁧סכַך⁩⁦,⁩ for the ⁧נשמה⁩. The ⁧פסוק⁩ in ⁦איוב י׳:י״א⁩ describes this: ⁧עוֹר וּבָשָׂר תַּלְבִּישֵׁנִי וּבַעֲצָמוֹת וְג...
   - normalized: לבוש, a סכַך, for the נשמה. The פסוק in איוב י׳:י״א describes this: עוֹר וּבָשָׂר תַּלְבִּישֵׁנִי וּבַעֲצָמוֹת וְגִידִים תְּשֹׂכְ...
-- Typst source, page 286, Pinchas 5785, line 9325
-  - visual: [page-0286.png](typeset-audit-pages/page-0286.png), [page-0287.png](typeset-audit-pages/page-0287.png)
+- Typst source, page 288, Pinchas 5785, line 9362
+  - visual: [page-0288.png](typeset-audit-pages/page-0288.png), [page-0289.png](typeset-audit-pages/page-0289.png)
   - א׳:ג׳)⁩: ⁧וַיְצַו אֶת שְׁלֹמֹה בְנוֹ לֵאמֹר אָנֹכִי הֹלֵךְ בְּדֶרֶךְ כׇּל הָאָרֶץ⁩ -...
   - normalized: א׳:ג׳): וַיְצַו אֶת שְׁלֹמֹה בְנוֹ לֵאמֹר אָנֹכִי הֹלֵךְ בְּדֶרֶךְ כׇּל הָאָרֶץ - I'...
-- Typst source, page 293, Matos-Maasei 5785, line 9540
-  - visual: [page-0293.png](typeset-audit-pages/page-0293.png), [page-0294.png](typeset-audit-pages/page-0294.png)
+- Typst source, page 295, Matos-Maasei 5785, line 9577
+  - visual: [page-0295.png](typeset-audit-pages/page-0295.png), [page-0296.png](typeset-audit-pages/page-0296.png)
   - shouldn't daven that her son would die. It's brought down in ⁦מכות ב:ו⁩:
   - normalized: shouldn't daven that her son would die. It's brought down in מכות ב:ו:
-- Typst source, page 297, Devarim 5784, line 9715
-  - visual: [page-0297.png](typeset-audit-pages/page-0297.png)
+- Typst source, page 299, Devarim 5784, line 9752
+  - visual: [page-0299.png](typeset-audit-pages/page-0299.png)
   - pasuk in ⁦זכריה א׳:ט״ז⁩: ⁧שַׁבְתִּי לִירוּשָׁלַם בְּרַחֲמִים⁩. Another is what we say three
   - normalized: pasuk in זכריה א׳:ט״ז: שַׁבְתִּי לִירוּשָׁלַם בְּרַחֲמִים. Another is what we say three
-- Typst source, page 309, Eikev 5784, line 10126
-  - visual: [page-0309.png](typeset-audit-pages/page-0309.png), [page-0310.png](typeset-audit-pages/page-0310.png)
+- Typst source, page 311, Eikev 5784, line 10163
+  - visual: [page-0311.png](typeset-audit-pages/page-0311.png), [page-0312.png](typeset-audit-pages/page-0312.png)
   - א׳:ב׳)⁩⁩, and then it says ⁧אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם ⁦(ישעיהו נ״א:י״ב)⁩⁩ lat...
   - normalized: א׳:ב׳), and then it says אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם                  later on
-- Typst source, page 361, Mussaf Yom Tov 5783, line 11832
-  - visual: [page-0361.png](typeset-audit-pages/page-0361.png)
+- Typst source, page 363, Mussaf Yom Tov 5783, line 11869
+  - visual: [page-0363.png](typeset-audit-pages/page-0363.png)
   - ...⁧שֵׁשׁ כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד⁩ - six wings, as is brought down in ⁦ישעיהו ו׳:ב׳⁩. However, there is another pasuk in ⁦יחזקאל א׳:ו׳⁩ which says ⁧וְאַר...
   - normalized: ...כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד - six wings, as is brought down in ישעיהו ו׳:ב׳. However, there is another pasuk in יחזקאל א׳:ו׳ which says וְאַרְבַּע כְּנָפַ...
-- Typst source, page 370, Dvar Torah Pesach 5785, line 12174
-  - visual: [page-0369.png](typeset-audit-pages/page-0369.png), [page-0370.png](typeset-audit-pages/page-0370.png)
+- Typst source, page 372, Dvar Torah Pesach 5785, line 12211
+  - visual: [page-0371.png](typeset-audit-pages/page-0371.png), [page-0372.png](typeset-audit-pages/page-0372.png)
   - ...en a single line from the ⁧משנה⁩ in ‪‫מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ‬ ‫:סנהדרין‬ (ב׳:ד׳)‬ - A king has the right to break
   - normalized: ...en a single line from the משנה in מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ :סנהדרין         - A king has the right to break
-- Typst source, page 376, Pesach Sheini 5785, line 12381
-  - visual: [page-0376.png](typeset-audit-pages/page-0376.png)
+- Typst source, page 378, Pesach Sheini 5785, line 12418
+  - visual: [page-0378.png](typeset-audit-pages/page-0378.png)
   - ט׳:ז׳)⁩⁩? Why should we be left out? Why
   - normalized: ט׳:ז׳)? Why should we be left out? Why
-- Typst source, page 383, Shavuos 5784, line 12628
-  - visual: [page-0383.png](typeset-audit-pages/page-0383.png), [page-0384.png](typeset-audit-pages/page-0384.png)
+- Typst source, page 385, Shavuos 5784, line 12665
+  - visual: [page-0385.png](typeset-audit-pages/page-0385.png), [page-0386.png](typeset-audit-pages/page-0386.png)
   - א:נ״ו)⁩ that at ⁧הר סיני⁩⁦,⁩ ⁧כלל ישראל⁩ was sleeping. They went to sleep that
   - normalized: א:נ״ו) that at הר סיני, כלל ישראל was sleeping. They went to sleep that
-- Typst source, page 385, Shavuos 5785, line 12691
-  - visual: [page-0385.png](typeset-audit-pages/page-0385.png), [page-0386.png](typeset-audit-pages/page-0386.png)
+- Typst source, page 387, Shavuos 5785, line 12728
+  - visual: [page-0387.png](typeset-audit-pages/page-0387.png), [page-0388.png](typeset-audit-pages/page-0388.png)
   - ⁧שיר השירים⁩. He mentions a fascinating ⁧מדרש⁩ based on a pasuk in ⁦מלכים א ה:י״ב⁩, describing the vastness of ⁦שלמה המלך'⁩s wisdom. The ⁧נביא⁩ says, ⁧וַי...
   - normalized: שיר השירים. He mentions a fascinating מדרש based on a pasuk in מלכים א ה:י״ב, describing the vastness of שלמה המלך's wisdom. The נביא says, וַיְדַבֵּר שְׁ...
-- Typst source, page 400, Elul 5785, line 13175
-  - visual: [page-0400.png](typeset-audit-pages/page-0400.png)
+- Typst source, page 402, Elul 5785, line 13212
+  - visual: [page-0402.png](typeset-audit-pages/page-0402.png)
   - כ״ז:ד׳)⁩⁩. What does ⁧דוד המלך⁩ mean by ⁧כׇּל יְמֵי חַיַּי⁩⁦?⁩
   - normalized: כ״ז:ד׳). What does דוד המלך mean by כׇּל יְמֵי חַיַּי?
-- Typst source, page 456, Krovitz, line 15075
-  - visual: [page-0456.png](typeset-audit-pages/page-0456.png)
+- Typst source, page 458, Krovitz, line 15112
+  - visual: [page-0458.png](typeset-audit-pages/page-0458.png)
   - קי״ב:ב׳)⁩
   - normalized: קי״ב:ב׳)
-- Typst source, page 464, Purim 5785, line 15295
-  - visual: [page-0464.png](typeset-audit-pages/page-0464.png), [page-0465.png](typeset-audit-pages/page-0465.png)
+- Typst source, page 466, Purim 5785, line 15332
+  - visual: [page-0466.png](typeset-audit-pages/page-0466.png), [page-0467.png](typeset-audit-pages/page-0467.png)
   - this connection mean? He brings a ⁧פסוק⁩ from ⁦שמות ד:י״ד⁩: ⁧וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ⁩.
   - normalized: this connection mean? He brings a פסוק from שמות ד:י״ד: וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ.
 ## MEDIUM - quote surrounded by spaces
 
-- PDF visual text, page 12, יעקב מנחם רבינוביץ, line 17
-  - visual: [page-0012.png](typeset-audit-pages/page-0012.png)
+- PDF visual text, page 14, יעקב מנחם רבינוביץ, line 17
+  - visual: [page-0014.png](typeset-audit-pages/page-0014.png)
   - ‫נ"י‪ ,‬אחדשכ"ט החו"ש‪ ,‬מאוד שמח ליבי בעת שקבלתי העלים מספר אשר יכונה " הדבר בי"‬
   - normalized: נ"י א,חדשכ"ט החו"ש מ,אוד שמח ליבי בעת שקבלתי העלים מספר אשר יכונה " הדבר בי"
-- PDF visual text, page 24, About the Name, line 30
-  - visual: [page-0024.png](typeset-audit-pages/page-0024.png)
+- PDF visual text, page 26, About the Name, line 30
+  - visual: [page-0026.png](typeset-audit-pages/page-0026.png)
   - Zeidy as the ⁧“‫ ⁩”ַּמְלָאְך‬in this pasuk feels natural, as anyone who knows him
   - normalized: Zeidy as the “ ”ַּמְלָאְךin this pasuk feels natural, as anyone who knows him
-- PDF visual text, page 45, asked him, “Did you daven during those 40 days?” “What a question! Three, line 5
-  - visual: [page-0045.png](typeset-audit-pages/page-0045.png)
+- PDF visual text, page 47, asked him, “Did you daven during those 40 days?” “What a question! Three, line 5
+  - visual: [page-0047.png](typeset-audit-pages/page-0047.png)
   - times a day, of course!” “Did you read any ⁧‫“ ”?⁩תהלים‬Of course,” answered
   - normalized: times a day, of course!” “Did you read any “ ”?תהליםOf course,” answered
-- PDF visual text, page 48, Lech Lecha 5784, line 9
-  - visual: [page-0048.png](typeset-audit-pages/page-0048.png)
+- PDF visual text, page 50, Lech Lecha 5784, line 9
+  - visual: [page-0050.png](typeset-audit-pages/page-0050.png)
   - ‫ ⁩ְׁשֶמָך‬refers to ⁧‫⁩ֵוֱאֹלֵקי ַיֲעֹקב‬. ⁧“‫ ⁩”ָיכֹול ִיְהיּו חֹוְת ִמין ְּבֻכָּלן‬- the bracha could have ended
   - normalized: ְׁשֶמָךrefers to ֵוֱאֹלֵקי ַיֲעֹקב. “ ”ָיכֹול ִיְהיּו חֹוְת ִמין ְּבֻכָּלן- the bracha could have ended
-- PDF visual text, page 48, Lech Lecha 5784, line 10
-  - visual: [page-0048.png](typeset-audit-pages/page-0048.png)
+- PDF visual text, page 50, Lech Lecha 5784, line 10
+  - visual: [page-0050.png](typeset-audit-pages/page-0050.png)
   - by saying ⁧“‫ ְּבָך חֹוְת ִמין ְוֹלא ָבֶהם‬,‫ ”ַּת ְלמּוד לֹוַמר ֶוְהֵיה ְּבָר ָכה‬,‫ ⁩ָמֵגן...
   - normalized: by saying “ ְּבָך חֹוְת ִמין ְוֹלא ָבֶהם, ”ַּת ְלמּוד לֹוַמר ֶוְהֵיה ְּבָר ָכה, ָמֵגן ַאְבָר...
-- PDF visual text, page 60, Vayairah 5786 (1), line 26
-  - visual: [page-0060.png](typeset-audit-pages/page-0060.png)
+- PDF visual text, page 62, Vayairah 5786 (1), line 26
+  - visual: [page-0062.png](typeset-audit-pages/page-0062.png)
   - sick person said, “⁧‫ ֶהֱחִייַת ִני‬,‫”⁩ַר ִבּי‬. So there are a number of things you should
   - normalized: sick person said, “ ֶהֱחִייַת ִני,”ַר ִבּי. So there are a number of things you should
-- PDF visual text, page 77, fully appreciates the immense     זכות of being     מוותר and would eagerly embrace, line 24
-  - visual: [page-0077.png](typeset-audit-pages/page-0077.png)
+- PDF visual text, page 79, fully appreciates the immense     זכות of being     מוותר and would eagerly embrace, line 24
+  - visual: [page-0079.png](typeset-audit-pages/page-0079.png)
   - father’s sefarim, he responded with his characteristic humility: “⁧‫ ⁩אבא‬lived in
   - normalized: father’s sefarim, he responded with his characteristic humility: “ אבאlived in
-- PDF visual text, page 108, Vayechi 5783, line 15
-  - visual: [page-0108.png](typeset-audit-pages/page-0108.png)
+- PDF visual text, page 110, Vayechi 5783, line 15
+  - visual: [page-0110.png](typeset-audit-pages/page-0110.png)
   - The second ⁧‫ ⁩זכות‬is that ⁧‫ ⁩יעקב‬is frequently referred to as “⁧‫ ”⁩הזקן‬in both the ⁧‫ ⁩תורה‬
   - normalized: The second  זכותis that  יעקבis frequently referred to as “ ”הזקןin both the  תורה
-- PDF visual text, page 108, Vayechi 5783, line 17
-  - visual: [page-0108.png](typeset-audit-pages/page-0108.png)
+- PDF visual text, page 110, Vayechi 5783, line 17
+  - visual: [page-0110.png](typeset-audit-pages/page-0110.png)
   - than ⁧‫יעקב‬,⁩ the title “⁧‫ ”⁩זקן‬is uniquely associated with ⁧‫⁩יעקב‬. One example of
   - normalized: than יעקב, the title “ ”זקןis uniquely associated with יעקב. One example of
-- PDF visual text, page 123, Vaeira 5785, line 12
-  - visual: [page-0123.png](typeset-audit-pages/page-0123.png)
+- PDF visual text, page 125, Vaeira 5785, line 12
+  - visual: [page-0125.png](typeset-audit-pages/page-0125.png)
   - him, “⁧‫ ⁩פרעה‬will listen to you.”
   - normalized: him, “ פרעהwill listen to you.”
-- PDF visual text, page 181, Vayikra 5784, line 17
-  - visual: [page-0181.png](typeset-audit-pages/page-0181.png)
+- PDF visual text, page 183, Vayikra 5784, line 17
+  - visual: [page-0183.png](typeset-audit-pages/page-0183.png)
   - - “If the ⁧ ‫[ ⁩נשיא‬which refers to the ⁧ ‫ ]⁩מלך‬will do an ⁧ ”‫ ⁩עבירה‬- but rather ⁧ ‫ ⁩ֲאֶׁשר‬
   - normalized: - “If the  [ נשיאwhich refers to the   ]מלךwill do an  ” עבירה- but rather   ֲאֶׁשר
-- PDF visual text, page 185, Tzav 5783, line 13
-  - visual: [page-0185.png](typeset-audit-pages/page-0185.png)
+- PDF visual text, page 187, Tzav 5783, line 13
+  - visual: [page-0187.png](typeset-audit-pages/page-0187.png)
   - protested to Hashem, saying, “⁧‫ ⁩בני ישראל‬can’t do this! The ⁧‫ ⁩שה‬is ⁦‫⁩’מצרים‬s ⁧‫עבודה‬
   - normalized: protested to Hashem, saying, “ בני ישראלcan’t do this! The  שהis ’מצריםs עבודה
-- PDF visual text, page 185, Tzav 5783, line 14
-  - visual: [page-0185.png](typeset-audit-pages/page-0185.png)
+- PDF visual text, page 187, Tzav 5783, line 14
+  - visual: [page-0187.png](typeset-audit-pages/page-0187.png)
   - ‫זרה‬,⁩ and they will kill us!” Hashem responded, ⁧“‫ ⁩”חייך‬- I swear, they are not
   - normalized: זרה, and they will kill us!” Hashem responded, “ ”חייך- I swear, they are not
-- PDF visual text, page 242, Naso 5784, line 37
-  - visual: [page-0242.png](typeset-audit-pages/page-0242.png)
+- PDF visual text, page 244, Naso 5784, line 37
+  - visual: [page-0244.png](typeset-audit-pages/page-0244.png)
   - he was told this ⁦‫⁩’מלאך‬s name is the ⁧‫⁩שטן‬. The Rebbe cried out, “⁧‫ ⁩גָאט זָאל ָאּפהיטן‬
   - normalized: he was told this ’מלאךs name is the שטן. The Rebbe cried out, “ גָאט זָאל ָאּפהיטן
-- PDF visual text, page 267, “What brings you here?”     רב ברוך asked. “Well,” the     אלטע Rebbe replied, “I, line 16
-  - visual: [page-0267.png](typeset-audit-pages/page-0267.png)
+- PDF visual text, page 269, “What brings you here?”     רב ברוך asked. “Well,” the     אלטע Rebbe replied, “I, line 16
+  - visual: [page-0269.png](typeset-audit-pages/page-0269.png)
   - collect ⁧‫“ ?⁩צדקה‬But why didn’t you just teach them the meaning of the word
   - normalized: collect “ ?צדקהBut why didn’t you just teach them the meaning of the word
-- PDF visual text, page 272, the     משנה in Pirkei Avos that discusses the     ֲעָׂשָר ה ִנִּסים that happened in the   בית, line 17
-  - visual: [page-0272.png](typeset-audit-pages/page-0272.png)
+- PDF visual text, page 274, the     משנה in Pirkei Avos that discusses the     ֲעָׂשָר ה ִנִּסים that happened in the   בית, line 17
+  - visual: [page-0274.png](typeset-audit-pages/page-0274.png)
   - one ever said, ⁧“‫ ⁩”צר לי המקום‬- meaning Hashem, who is ⁧‫⁩המקום‬. No one ever
   - normalized: one ever said, “ ”צר לי המקום- meaning Hashem, who is המקום. No one ever
-- PDF visual text, page 289, Matos-Maasei 5783, line 38
-  - visual: [page-0289.png](typeset-audit-pages/page-0289.png)
+- PDF visual text, page 291, Matos-Maasei 5783, line 38
+  - visual: [page-0291.png](typeset-audit-pages/page-0291.png)
   - Someone once came to R’ Chaim and said, ⁧“‫ ⁩”מחלה חולה‬- if you translate that
   - normalized: Someone once came to R’ Chaim and said, “ ”מחלה חולה- if you translate that
-- PDF visual text, page 290, פסוק because the final     פסוק ends on a negative note, and we want to close on, line 6
-  - visual: [page-0290.png](typeset-audit-pages/page-0290.png)
+- PDF visual text, page 292, פסוק because the final     פסוק ends on a negative note, and we want to close on, line 6
+  - visual: [page-0292.png](typeset-audit-pages/page-0292.png)
   - R’ Chaim immediately responded, “⁧‫ ⁩חולה‬doesn’t mean sick in this context.
   - normalized: R’ Chaim immediately responded, “ חולהdoesn’t mean sick in this context.
-- PDF visual text, page 305, to start filling in this    בור . It’s too big. I’ll never be able to finish it. Might as, line 27
-  - visual: [page-0305.png](typeset-audit-pages/page-0305.png)
+- PDF visual text, page 307, to start filling in this    בור . It’s too big. I’ll never be able to finish it. Might as, line 27
+  - visual: [page-0307.png](typeset-audit-pages/page-0307.png)
   - young man answered, “⁧‫ ⁩אליהו הנביא‬came to me and told me that the ⁦‫ ב״ח‬is in
   - normalized: young man answered, “ אליהו הנביאcame to me and told me that the  ב״חis in
-- PDF visual text, page 456, Krovitz, line 9
-  - visual: [page-0456.png](typeset-audit-pages/page-0456.png)
+- PDF visual text, page 458, Krovitz, line 9
+  - visual: [page-0458.png](typeset-audit-pages/page-0458.png)
   - answer “⁧‫ ⁩קרובץ‬is ⁧‫קרובץ לפורים‬,⁩ it’s the thing that we say on ⁧‫⁩פורים‬.” But what
   - normalized: answer “ קרובץis קרובץ לפורים, it’s the thing that we say on פורים.” But what
 ## MEDIUM - space before punctuation in Typst source
 
-- Typst source, page 370, Dvar Torah Pesach 5785, line 12174
-  - visual: [page-0369.png](typeset-audit-pages/page-0369.png), [page-0370.png](typeset-audit-pages/page-0370.png)
+- Typst source, page 372, Dvar Torah Pesach 5785, line 12211
+  - visual: [page-0371.png](typeset-audit-pages/page-0371.png), [page-0372.png](typeset-audit-pages/page-0372.png)
   - ...tten a single line from the ⁧משנה⁩ in ‪‫מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ‬ ‫:סנהדרין‬ (ב׳:ד׳)‬ - A king has the right to break
   - normalized: ...tten a single line from the משנה in מֶּלֶךְ פוֹרֵץ \[גֶדֶר\] לַעֲשׂוֹת לוֹ דֶרֶךְ :סנהדרין (ב׳:ד׳) - A king has the right to break
 ## MEDIUM - space before sentence punctuation
 
-- PDF visual text, page 9, ר’ יששכר בנימין ,  I’m here with your     אייניקל Ari, who is being    מקיים כיבוד אב . [Even though there’s a whole, line 32
-  - visual: [page-0009.png](typeset-audit-pages/page-0009.png)
+- PDF visual text, page 11, ר’ יששכר בנימין ,  I’m here with your     אייניקל Ari, who is being    מקיים כיבוד אב . [Even though there’s a whole, line 32
+  - visual: [page-0011.png](typeset-audit-pages/page-0011.png)
   - children, your ⁧‫אייניקלעך‬,⁩ and your ⁧‫עיר אייניקלעך‬,⁩ all following ⁧,‫ בנים ובני בנים עוסקים בתורה ובמצוות‬,‫בדרך השם‬
   - normalized: children, your אייניקלעך, and your עיר אייניקלעך, all following , בנים ובני בנים עוסקים בתורה ובמצוותב,דרך השם
-- PDF visual text, page 15, May all of Klal Yisroel merit a Ksiva V’chasima Tova, and may this Sefer, line 9
-  - visual: [page-0015.png](typeset-audit-pages/page-0015.png)
+- PDF visual text, page 17, May all of Klal Yisroel merit a Ksiva V’chasima Tova, and may this Sefer, line 9
+  - visual: [page-0017.png](typeset-audit-pages/page-0017.png)
   - “Hakadosh Boruch Hu Y’shalem S’charam .….”
-- PDF visual text, page 175, deeply embarrassed. Not only had I failed to be   דן לכף זכות ,  but I had also not, line 19
-  - visual: [page-0175.png](typeset-audit-pages/page-0175.png)
+- PDF visual text, page 177, deeply embarrassed. Not only had I failed to be   דן לכף זכות ,  but I had also not, line 19
+  - visual: [page-0177.png](typeset-audit-pages/page-0177.png)
   - could have stood with the ⁧‫ ⁩מנין‬and mumbled under his breath ⁧,‫ ה׳ ָלָקח‬,‫ה׳ ָנַת ן‬
   - normalized: could have stood with the  מניןand mumbled under his breath , ה׳ ָלָקחה,׳ ָנַת ן
-- PDF visual text, page 223, should not be     מבזה or make fun of anyone, and you should certainly be very, line 12
-  - visual: [page-0223.png](typeset-audit-pages/page-0223.png)
+- PDF visual text, page 225, should not be     מבזה or make fun of anyone, and you should certainly be very, line 12
+  - visual: [page-0225.png](typeset-audit-pages/page-0225.png)
   - a ⁧ ‫ ⁩כהן‬go to the ⁧ ‫ ⁩קבר‬of ⁧ ‫ ⁩?ר’ שמעון בר יוחאי‬It’s a very interesting ⁧ ‫⁩קשיא‬. We
   - normalized: a   כהןgo to the   קברof   ?ר’ שמעון בר יוחאיIt’s a very interesting  קשיא. We
-- PDF visual text, page 305, to start filling in this    בור . It’s too big. I’ll never be able to finish it. Might as, line 26
-  - visual: [page-0305.png](typeset-audit-pages/page-0305.png)
+- PDF visual text, page 307, to start filling in this    בור . It’s too big. I’ll never be able to finish it. Might as, line 26
+  - visual: [page-0307.png](typeset-audit-pages/page-0307.png)
   - are you not coming to give a ⁧‫ ⁩שלום עליכם‬to my father-in-law the ⁦‫ ?”⁩ב״ח‬The
   - normalized: are you not coming to give a  שלום עליכםto my father-in-law the  ?”ב״חThe
-- PDF visual text, page 421, Sukkos 5786, line 21
-  - visual: [page-0421.png](typeset-audit-pages/page-0421.png)
+- PDF visual text, page 423, Sukkos 5786, line 21
+  - visual: [page-0423.png](typeset-audit-pages/page-0423.png)
   - Why specifically this “easy ⁧‫?”⁩מצוה‬
   - normalized: Why specifically this “easy ?”מצוה
-- PDF visual text, page 462, the    מגילה ,  there must be an exact midpoint, which represents the point of, line 26
-  - visual: [page-0462.png](typeset-audit-pages/page-0462.png)
+- PDF visual text, page 464, the    מגילה ,  there must be an exact midpoint, which represents the point of, line 26
+  - visual: [page-0464.png](typeset-audit-pages/page-0464.png)
   - words of this ⁧‫ !⁩ׇמׇמ ְר ֳּד ַכי ַהְּיהּוִד י⁧ ?⁩פסוק‬Until ⁦‫⁩’מרדכי‬s name is spoken here by...
   - normalized: words of this  !ׇמׇמ ְר ֳּד ַכי ַהְּיהּוִד י פסוק?Until ’מרדכיs name is spoken here by the

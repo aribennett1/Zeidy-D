@@ -1423,13 +1423,13 @@ function isolateHebrewRuns(typstContent) {
   const rtlReferenceSafeContent = protectMarkedRtlReferences(shminiNoteSafeContent, protect);
 
   const protectHebrewTextWithReference = (_match, hebrewText, reference) => {
-      const isRtlReference = hebrewText.endsWith(RTL_REFERENCE_MARKER);
-      const cleanHebrewText = hebrewText.replace(RTL_REFERENCE_MARKER, "");
-      const isolatedReference = isRtlReference
-        ? reference
-        : `${LTR_ISOLATE}${reference}${POP_DIRECTIONAL_ISOLATE}`;
+    const isRtlReference = hebrewText.endsWith(RTL_REFERENCE_MARKER);
+    const cleanHebrewText = hebrewText.replace(RTL_REFERENCE_MARKER, "");
+    const isolatedReference = isRtlReference
+      ? reference
+      : `${LTR_ISOLATE}${reference}${POP_DIRECTIONAL_ISOLATE}`;
 
-      return protect(`${RTL_ISOLATE}${normalizeInlineWhitespace(cleanHebrewText)} ${isolatedReference}${POP_DIRECTIONAL_ISOLATE}`);
+    return protect(`${RTL_ISOLATE}${normalizeInlineWhitespace(cleanHebrewText)} ${isolatedReference}${POP_DIRECTIONAL_ISOLATE}`);
   };
 
   const textWithReferenceSafeContent = rtlReferenceSafeContent
@@ -2031,26 +2031,27 @@ function applyTextRules(typstContent) {
   const result = smartenNestedSingleQuotes(repairQuotedHebrewRuns(
     normalizeIsolatedPunctuationSpacing(
       mergeAdjacentHebrewPunctuatedIsolates(
-      normalizeHebrewInitialismExpansionRows(normalizeHebrewListHardBreaks(
-        repairIntraWordStyledHebrew(
-          repairHebrewIsolateContinuations(
-            repairStyledHebrewContinuations(
-              protectMixedLtrParentheticals(
-                repairTwoPartHebrewCommaDashPhrases(
-                  repairSplitMasechtaDafQuestions(
-                    repairSplitGemaraSources(
-                      repairQuotedHebrewRuns(
-                        repairPesachMishnahQuote(isolateHebrewRuns(
-                          moveLeadingHebrewSourceAfterQuote(
-                            repairEscapedHebrewParagraphCitations(
-                              normalizeMisplacedHebrewCommas(
-                                normalizePunctuationSpacing(
-                                  normalizeColonHebrewSoftBreaks(normalizeNumberedSoftBreaks(paragraphBreakSafeContent))
+        normalizeHebrewInitialismExpansionRows(normalizeHebrewListHardBreaks(
+          repairIntraWordStyledHebrew(
+            repairHebrewIsolateContinuations(
+              repairStyledHebrewContinuations(
+                protectMixedLtrParentheticals(
+                  repairTwoPartHebrewCommaDashPhrases(
+                    repairSplitMasechtaDafQuestions(
+                      repairSplitGemaraSources(
+                        repairQuotedHebrewRuns(
+                          repairPesachMishnahQuote(isolateHebrewRuns(
+                            moveLeadingHebrewSourceAfterQuote(
+                              repairEscapedHebrewParagraphCitations(
+                                normalizeMisplacedHebrewCommas(
+                                  normalizePunctuationSpacing(
+                                    normalizeColonHebrewSoftBreaks(normalizeNumberedSoftBreaks(paragraphBreakSafeContent))
+                                  )
                                 )
                               )
                             )
-                          )
-                        ))
+                          ))
+                        )
                       )
                     )
                   )
@@ -2058,8 +2059,7 @@ function applyTextRules(typstContent) {
               )
             )
           )
-        )
-      ))
+        ))
       )
     )
   ));
@@ -2575,7 +2575,37 @@ function renderTypstDocument(entries, options, indexState = null) {
   console.error(`Converting ${entries.length} article${entries.length === 1 ? "" : "s"} from source files...`);
 
   if (options.all) {
-    parts.push(`#set page(header: none, footer: none)
+    const coverPath = path.relative(OUTPUT_DIR, path.join(ROOT_DIR, "Cover/Cover.png")).split(path.sep).join("/");
+    parts.push(`#set page(header: none, footer: none, foreground: none, margin: 0in)
+#image(${typstString(coverPath)}, width: 100%, height: 100%, fit: "cover")
+#pagebreak()
+#set page(margin: ${typstPageMargin(settings)})
+#v(1fr)
+#block(width: 100%)[
+  #set text(size: 10pt)
+  #set par(justify: false, leading: 0.65em)
+  *An Anthology of Torah Insights, Stories, and Reflections*
+
+  On the Parsha, the Moadim, and Jewish Life
+
+  Dr. Leslie Bennett
+
+  #v(0.25in)
+  Copyright © 2027 Dr. Leslie Bennett
+
+  All rights reserved.
+
+  No part of this publication may be reproduced, stored in a retrieval system,
+  or transmitted in any form or by any means without prior written permission,
+  except for brief quotations in reviews and other uses permitted by law.
+
+  #v(0.15in)
+  For additional Torah insights, audio recordings, and inquiries, visit
+  #link("https://zeidyd.com")[zeidyd.com].
+
+  QR codes and links throughout this volume connect readers to related material online.
+]
+#pagebreak()
 #outline(
   title: [Contents],
   target: heading.where(level: 1),
@@ -2641,12 +2671,12 @@ function renderTypstDocument(entries, options, indexState = null) {
     const heading = entry.route === "/10-teves/5785/"
       ? `#place[#hide[#heading(level: 1)[10 Teves 5785]]]${headingAnchor}\n#heading(level: 1, outlined: false, bookmarked: false)[${headingTitle}]`
       : entry.isHaskama || entry.isPdfPage
-      ? `#place[#hide[#heading(level: 1)[${headingTitle}]]]`
-      : isFrontMatter
-      ? `#heading(level: 1)[${headingTitle}]`
-      : entry.title.includes("\n")
-      ? `#heading(level: 1)[${headingTitle}]`
-      : `= ${headingTitle}${headingAnchor}`;
+        ? `#place[#hide[#heading(level: 1)[${headingTitle}]]]`
+        : isFrontMatter
+          ? `#heading(level: 1)[${headingTitle}]`
+          : entry.title.includes("\n")
+            ? `#heading(level: 1)[${headingTitle}]`
+            : `= ${headingTitle}${headingAnchor}`;
     const margin = entry.isPdfPage ? "0in" : typstPageMargin(settings);
 
     parts.push(`#set page(header: ${header}, footer: ${footer}, foreground: ${foreground}, margin: ${margin})
