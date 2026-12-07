@@ -2432,6 +2432,9 @@ function renderTypstDocument(entries, options, indexState = null) {
     bottom: ${settings.bottom},
   ),
   numbering: "1",
+  // Keep the footer at the body boundary: this leaves at least 0.25in
+  // below the QR image for both supported trim sizes.
+  footer-descent: 0in,
 )
 #set text(
   font: "Times New Roman",
@@ -2549,9 +2552,9 @@ function renderTypstDocument(entries, options, indexState = null) {
   ]
 
   if calc.odd(here().page()) {
-    place(bottom + right, dx: -0.18in, dy: -0.18in)[#right-link-block]
+    place(bottom + right, dx: -0.18in, dy: -0.25in)[#right-link-block]
   } else {
-    place(bottom + left, dx: 0.18in, dy: -0.18in)[#left-link-block]
+    place(bottom + left, dx: 0.18in, dy: -0.25in)[#left-link-block]
   }
 }
 
